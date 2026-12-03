@@ -1,63 +1,126 @@
 level;type;topic;topic_id;estonian;english;example;notes;id;grammar
-A1;word;Basics;Основы;jah;yes;Jah, ma tulen. — Yes, I'm coming.;;;
-A1;word;Basics;Основы;ei;no, not;Ei, aitäh. — No, thank you.;;;
-A1;word;Basics;Основы;ja;and;Mina ja sina. — You and I.;;;
-A1;word;Basics;Основы;või;or;Kas kohv või tee? — Coffee or tea?;;;
-A1;word;Basics;Основы;aga;but, whereas;Ilm on ilus, aga külm. — The weather is nice but cold.;;;
-A1;word;Basics;Основы;sest;because;Ma jään koju, sest sajab vihma. — I'm staying home because it's raining.;;;a2-conjunctions
-A1;word;Basics;Основы;et;that, so that;Ma tean, et sa oled väsinud. — I know you're tired. • Ma tulin, et sind aidata. — I came to help you.;;;a2-conjunctions
-A1;word;Basics;Основы;kui;if, when, than;Kui sul on aega, helista. — If you have time, call me. • Ta on pikem kui mina. — He is taller than I am.;Three meanings: if, when and than (in comparisons). Also used in kui palju? (how much/many?) and kui vana? (how old?).;;a2-conjunctions
-A1;word;Question words;Вопросительные слова;mis;what, which;Mis see on? — What is this? • Mis värvi see on? — What colour is it?;Can mean both what? and which? Forms include mida (object), mille (genitive), millega (with what) and millest (about what).;;a1-question-words
-A1;word;Question words;Вопросительные слова;kes;who;Kes see on? — Who is this? • Kes seal on? — Who's there?;Forms include keda (object: who), kelle (whose), kellele (to whom), kellel (who has) and kellega (with whom).;;a1-question-words
-A1;word;Question words;Вопросительные слова;kus;where;Kus sa elad? — Where do you live? • Kus on tualett? — Where is the toilet?;Answers often use the -s or -l location ending: koolis (at school), tööl (at work).;;a1-question-words
-A1;word;Question words;Вопросительные слова;kuhu;where (to);Kuhu sa lähed? — Where are you going? • Kuhu me läheme? — Where shall we go?;Answers often use a destination ending such as -sse or -le: poodi (to the shop), tööle (to work), koju (home).;;a1-question-words
-A1;word;Question words;Вопросительные слова;kust;where ... from;Kust sa tuled? — Where are you coming from? • Kust sa pärit oled? — Where are you from?;Answers often use -st or -lt: poest (from the shop), töölt (from work).;;a1-question-words
-A1;word;Question words;Вопросительные слова;millal;when;Millal sa tuled? — When are you coming? • Millal pood kinni läheb? — When does the shop close?;For an exact time, mis kell? (at what time?) is more common.;;a1-question-words
-A1;word;Question words;Вопросительные слова;miks;why;Miks sa naerad? — Why are you laughing? • Miks sa ei tulnud? — Why didn't you come?;A typical answer starts with sest (because).;;a1-question-words
-A1;word;Question words;Вопросительные слова;kuidas;how;Kuidas läheb? — How are things? • Kuidas see eesti keeles on? — How do you say this in Estonian?;;;a1-question-words
-A1;word;Question words;Вопросительные слова;mitu;how many;Mitu last sul on? — How many children do you have? • Mitu piletit sa ostsid? — How many tickets did you buy?;Used to ask how many. The following noun is in the singular partitive: mitu last (how many children), mitu korda (how many times).;;a1-question-words
+A1;word;Top 100 words;100 главных слов;tere;hello;Tere, kuidas läheb? — Hi, how are you? • Tere hommikust! — Good morning!;;;
+A1;word;Top 100 words;100 главных слов;aitäh;thank you;Aitäh abi eest! — Thank you for your help! • Aitäh, väga maitsev! — Thank you, it was delicious!;;;
+A1;word;Top 100 words;100 главных слов;palun;"please; here you are; you're welcome";Üks kohv, palun. — One coffee, please. • Palun, võtke istet. — Please have a seat.;Also a reply to aitäh (thank you): palun — you're welcome.;;
+A1;word;Top 100 words;100 главных слов;vabandust;sorry, excuse me;Vabandust, kus on jaam? — Excuse me, where is the station? • Vabandust, ma hilinesin. — Sorry I'm late.;;;
+A1;word;Top 100 words;100 главных слов;nägemist;goodbye;Nägemist, homseni! — Goodbye, see you tomorrow!;;;
+A1;word;Top 100 words;100 главных слов;jah;yes;Jah, ma tulen. — Yes, I'm coming.;;;
+A1;word;Top 100 words;100 главных слов;ei;no, not;Ei, aitäh. — No, thank you.;;;
+A1;word;Top 100 words;100 главных слов;ma;I (short form);Ma olen kodus. — I'm at home. • Ma ei tea. — I don't know.;Short form of mina (I).;;a1-pronouns
+A1;word;Top 100 words;100 главных слов;sa;you (short form);Kas sa tuled? — Are you coming? • Kus sa elad? — Where do you live?;Short form of sina (you).;;a1-pronouns
+A1;word;Top 100 words;100 главных слов;ta;he, she (short form);Ta on minu sõber. — He's my friend. • Ta ei ole kodus. — He's not at home.;Short form of tema (he/she).;;a1-pronouns
+A1;word;Top 100 words;100 главных слов;me;we (short form);Me elame Tartus. — We live in Tartu. • Me läheme koju. — We're going home.;Short form of meie (we).;;a1-pronouns
+A1;word;Top 100 words;100 главных слов;te;you (plural, short form);Kas te räägite vene keelt? — Do you speak Russian? • Kuhu te lähete? — Where are you going?;Short form of teie (you, plural or polite).;;a1-pronouns
+A1;word;Top 100 words;100 главных слов;nad;they (short form);Nad on kodus. — They're at home. • Nad tulevad homme. — They're coming tomorrow.;Short form of nemad (they).;;a1-pronouns
+A1;word;Top 100 words;100 главных слов;see;this, it;See on minu maja. — This is my house. • See raamat on huvitav. — This book is interesting.;Forms: seda (object), selle (genitive), sellega (with this). Plural: need (these).;;a1-pronouns
+A1;word;Top 100 words;100 главных слов;minu;my;See on minu raamat. — This is my book. • Minu ema on arst. — My mother is a doctor.;Short form: mu.;;a1-pronouns
+A1;word;Top 100 words;100 главных слов;mul;"I have (with on); on me";Mul on kass. — I have a cat. • Mul ei ole aega. — I don't have time.;Short form of minul. Mul on means I have.;;a1-pronouns
+A1;word;Top 100 words;100 главных слов;mulle;to me;Anna mulle vett, palun. — Please give me some water. • Mulle meeldib see. — I like this.;Short form of minule (to me).;;a1-pronouns
+A1;word;Top 100 words;100 главных слов;kõik;all, everyone, everything;Kõik on korras. — Everything is fine. • Kõik on siin. — Everyone is here.;Refers to all people (everyone) or all things (everything).;;
+A1;word;Top 100 words;100 главных слов;midagi;something, anything;Kas sa tahad midagi juua? — Would you like something to drink? • Ma ei taha midagi. — I don't want anything.;In a negative sentence, it means anything/nothing: ma ei näe midagi — I can't see anything.;;a2-indefinite
+A1;word;Top 100 words;100 главных слов;kas;"yes/no question marker; whether";Kas sa oled kodus? — Are you at home? • Kas sa räägid eesti keelt? — Do you speak Estonian?;Yes/no questions often use kas. Short replies can repeat the verb: Jah, räägin. — Yes, I do. Ei, ei räägi. — No, I don't.;;
+A1;word;Top 100 words;100 главных слов;mis;what, which;Mis see on? — What is this? • Mis värvi see on? — What colour is it?;Can mean both what? and which? Forms include mida (object), mille (genitive), millega (with what) and millest (about what).;;a1-question-words
+A1;word;Top 100 words;100 главных слов;mida;what (object form);Mida sa teed? — What are you doing? • Mida te soovite? — What would you like?;Partitive object form of mis (what). Used with verbs: mida sa teed? — What are you doing?;;a1-question-words
+A1;word;Top 100 words;100 главных слов;kes;who;Kes see on? — Who is this? • Kes seal on? — Who's there?;Forms include keda (object: who), kelle (whose), kellele (to whom), kellel (who has) and kellega (with whom).;;a1-question-words
+A1;word;Top 100 words;100 главных слов;kus;where;Kus sa elad? — Where do you live? • Kus on tualett? — Where is the toilet?;Answers often use the -s or -l location ending: koolis (at school), tööl (at work).;;a1-question-words
+A1;word;Top 100 words;100 главных слов;kuhu;where (to);Kuhu sa lähed? — Where are you going? • Kuhu me läheme? — Where shall we go?;Answers often use a destination ending such as -sse or -le: poodi (to the shop), tööle (to work), koju (home).;;a1-question-words
+A1;word;Top 100 words;100 главных слов;kust;where ... from;Kust sa tuled? — Where are you coming from? • Kust sa pärit oled? — Where are you from?;Answers often use -st or -lt: poest (from the shop), töölt (from work).;;a1-question-words
+A1;word;Top 100 words;100 главных слов;millal;when;Millal sa tuled? — When are you coming? • Millal pood kinni läheb? — When does the shop close?;For an exact time, mis kell? (at what time?) is more common.;;a1-question-words
+A1;word;Top 100 words;100 главных слов;miks;why;Miks sa naerad? — Why are you laughing? • Miks sa ei tulnud? — Why didn't you come?;A typical answer starts with sest (because).;;a1-question-words
+A1;word;Top 100 words;100 главных слов;kuidas;how;Kuidas läheb? — How are things? • Kuidas see eesti keeles on? — How do you say this in Estonian?;;;a1-question-words
+A1;word;Top 100 words;100 главных слов;mitu;how many;Mitu last sul on? — How many children do you have? • Mitu piletit sa ostsid? — How many tickets did you buy?;Used to ask how many. The following noun is in the singular partitive: mitu last (how many children), mitu korda (how many times).;;a1-question-words
+A1;word;Top 100 words;100 главных слов;ja;and;Mina ja sina. — You and I.;;;
+A1;word;Top 100 words;100 главных слов;aga;but, whereas;Ilm on ilus, aga külm. — The weather is nice but cold.;;;
+A1;word;Top 100 words;100 главных слов;või;or;Kas kohv või tee? — Coffee or tea?;;;
+A1;word;Top 100 words;100 главных слов;sest;because;Ma jään koju, sest sajab vihma. — I'm staying home because it's raining.;;;a2-conjunctions
+A1;word;Top 100 words;100 главных слов;et;that, so that;Ma tean, et sa oled väsinud. — I know you're tired. • Ma tulin, et sind aidata. — I came to help you.;;;a2-conjunctions
+A1;word;Top 100 words;100 главных слов;kui;if, when, than;Kui sul on aega, helista. — If you have time, call me. • Ta on pikem kui mina. — He is taller than I am.;Three meanings: if, when and than (in comparisons). Also used in kui palju? (how much/many?) and kui vana? (how old?).;;a2-conjunctions
+A1;word;Top 100 words;100 главных слов;ka;also, too;Mina tulen ka. — I'm coming too. • Ka mina tulen. — I'm coming as well.;;;
+A1;word;Top 100 words;100 главных слов;veel;still, yet, more;Kas sa tahad veel kohvi? — Would you like some more coffee? • Ma ei ole veel söönud. — I haven't eaten yet.;In negatives, often means yet: ma ei ole veel söönud — I haven't eaten yet.;;
+A1;word;Top 100 words;100 главных слов;juba;already;Ma olen juba kodus. — I'm already home. • Kas sa juba sõid? — Have you eaten already?;;;
+A1;word;Top 100 words;100 главных слов;ainult;only;Mul on ainult üks vend. — I only have one brother.;;;
+A1;word;Top 100 words;100 главных слов;vaja;"needed; necessary";Mul on vaja abi. — I need help. • Mul on vaja minna. — I need to go.;Mul on vaja + a noun in the partitive (what is needed), or + a -da infinitive (what needs doing).;;
+A1;word;Top 100 words;100 главных слов;siis;then;Siis me läksime koju. — Then we went home.;;;
+A1;word;Top 100 words;100 главных слов;nii;so, like this;Ära ole nii kurb. — Don't be so sad.;;;
+A1;word;Top 100 words;100 главных слов;siin;here;Ma olen siin. — I'm here.;;;a1-here-there
+A1;word;Top 100 words;100 главных слов;seal;there;Pood on seal. — The shop is over there.;;;a1-here-there
+A1;word;Top 100 words;100 главных слов;nüüd;now, by now;Nüüd ma saan aru. — Now I understand.;;;
+A1;word;Top 100 words;100 главных слов;täna;today;Täna on reede. — Today is Friday. • Täna õhtul lähen kinno. — I'm going to the cinema this evening.;;;a1-days-months
+A1;word;Top 100 words;100 главных слов;homme;tomorrow;Homme on puhkepäev. — Tomorrow is a day off.;;;a1-days-months
+A1;word;Top 100 words;100 главных слов;eile;yesterday;Eile sadas vihma. — It rained yesterday.;;;a1-days-months
+A1;word;Top 100 words;100 главных слов;väga;very;Väga hea! — Very good!;;;
+A1;word;Top 100 words;100 главных слов;palju;much, many, a lot;Mul on palju tööd. — I have a lot of work to do. • Palju õnne! — Congratulations! (Happy birthday!);Followed by the partitive: palju tööd (a lot of work), palju inimesi (many people).;;
+A1;word;Top 100 words;100 главных слов;natuke;a little;Ma räägin natuke eesti keelt. — I speak a little Estonian.;;;
+A1;word;Top 100 words;100 главных слов;hästi;well;Sa räägid hästi eesti keelt. — You speak Estonian well.;;;
+A1;word;Top 100 words;100 главных слов;olema;to be;Ma olen eestlane. — I'm Estonian. • Siin on pood. — There's a shop here.;"ma olen — I am; sa oled — you are; ta on — he/she is; ma olin — I was; ei ole/pole — am/is/are not.";;a1-olema
+A1;word;Top 100 words;100 главных слов;minema;to go;Ma lähen tööle. — I'm going to work. • Kuidas läheb? — How are things going?;"ma lähen — I go/am going; ma läksin — I went; mine! — Go!";;a1-infinitives
+A1;word;Top 100 words;100 главных слов;tulema;to come;Tule siia! — Come here!;ma tulen — I come/am coming.;;a1-infinitives
+A1;word;Top 100 words;100 главных слов;tegema;to do, to make;Mida sa teed? — What are you doing? • Ma teen süüa. — I'm cooking.;"ma teen — I do/make; ma tegin — I did/made; tee! — Do it!";;
+A1;word;Top 100 words;100 главных слов;saama;to get, to be able to, to become;Kas ma saan aidata? — Can I help? • Ma sain kingituse. — I got a present. • Temast saab arst. — He's going to become a doctor.;"ma saan — I get/can. Saan aru means I understand; temast saab means he/she will become.";;a1-infinitives
+A1;word;Top 100 words;100 главных слов;tahtma;to want;Ma tahan süüa. — I want to eat. • Ma tahan koju. — I want to go home.;ma tahan — I want. Followed by a -da infinitive: tahan süüa — I want to eat.;;a1-infinitives
+A1;word;Top 100 words;100 главных слов;võima;"to be allowed to; can, may";Kas ma võin sisse tulla? — May I come in? • Kas ma võin akna avada? — May I open the window?;"ma võin — I may/can; võib — it is allowed. Compare oskama (have a skill) and saama (be able to).";;a1-infinitives
+A1;word;Top 100 words;100 главных слов;pidama;"to have to; must";Ma pean minema. — I have to go. • Sa pead puhkama. — You need to rest.;ma pean — I must/have to. Followed by a -ma infinitive: pean minema — I have to go.;;a1-infinitives
+A1;word;Top 100 words;100 главных слов;oskama;to know how to, to be able to;Kas sa oskad ujuda? — Can you swim? • Ma oskan natuke eesti keelt. — I speak a little Estonian.;ma oskan — I know how to. Oskan eesti keelt means I speak/know Estonian.;;a1-infinitives
+A1;word;Top 100 words;100 главных слов;teadma;to know (a fact);Ma ei tea. — I don't know. • Kas sa tead, kus ta elab? — Do you know where he lives?;"ma tean — I know. Teadma is for facts; tundma is for knowing a person or being familiar with something.";;
+A1;word;Top 100 words;100 главных слов;meeldima;to like;Mulle meeldib muusika. — I like music. • Kas sulle meeldib siin? — Do you like it here?;mulle meeldib — I like (literally: it pleases me). The person liking something takes an -le form.;;a1-infinitives
+A1;word;Top 100 words;100 главных слов;elama;to live;Ma elan Tallinnas. — I live in Tallinn.;ma elan — I live.;;
+A1;word;Top 100 words;100 главных слов;töötama;to work;Ta töötab haiglas. — She works at a hospital.;ma töötan — I work.;;
+A1;word;Top 100 words;100 главных слов;õppima;to learn, to study;Ma õpin eesti keelt. — I'm learning Estonian. • Ma õpin ülikoolis. — I'm studying at university.;ma õpin — I study/am learning.;;a1-infinitives
+A1;word;Top 100 words;100 главных слов;käima;to go regularly, to attend, to visit;Ma käin iga päev tööl. — I go to work every day. • Ma käin poes. — I go to the shop.;ma käin — I go regularly/visit. Käin poes can mean I'm popping to the shop (and coming back).;;
+A1;word;Top 100 words;100 главных слов;rääkima;to speak, to talk;Kas sa räägid inglise keelt? — Do you speak English? • Räägi aeglasemalt, palun. — Please speak more slowly.;ma räägin — I speak/am talking.;;
+A1;word;Top 100 words;100 главных слов;ütlema;to say, to tell;Mida sa ütlesid? — What did you say? • Ütle, palun, kus on jaam. — Please tell me where the station is.;ma ütlen — I say/tell.;;
+A1;word;Top 100 words;100 главных слов;küsima;to ask;Võin ma küsida? — May I ask a question?;ma küsin — I ask.;;
+A1;word;Top 100 words;100 главных слов;nägema;to see;Ma näen sind. — I can see you. • Kas sa näed seda? — Can you see it?;ma näen — I see.;;
+A1;word;Top 100 words;100 главных слов;kuulma;to hear;Ma ei kuule sind. — I can't hear you.;Ma kuulen — I hear.;;
+A1;word;Top 100 words;100 главных слов;sööma;to eat;Mida sa sööd? — What are you eating?;ma söön — I eat.;;
+A1;word;Top 100 words;100 главных слов;jooma;to drink;Ma joon vett. — I'm drinking water.;ma joon — I drink.;;
+A1;word;Top 100 words;100 главных слов;ostma;to buy;Ma ostan leiba. — I'm buying bread.;ma ostan — I buy.;;
+A1;word;Top 100 words;100 главных слов;maksma;to pay, to cost;Kui palju see maksab? — How much does it cost? • Kas ma saan kaardiga maksta? — Can I pay by card?;"ma maksan — I pay; see maksab — it costs.";;
+A1;word;Top 100 words;100 главных слов;andma;to give;Anna mulle pliiats. — Give me a pencil. • Anna andeks! — Sorry!;"ma annan — I give; anna! — Give!; anna andeks — Forgive me!/Sorry!";;
+A1;word;Top 100 words;100 главных слов;võtma;to take;Võta üks komm. — Take a sweet. • Võta palun see raamat. — Please take this book.;ma võtan — I take.;;
+A1;word;Top 100 words;100 главных слов;panema;to put, to place;Pane raamat lauale. — Put the book on the table. • Pane jope selga. — Put your jacket on.;ma panen — I put/place.;;
+A1;word;Top 100 words;100 главных слов;aitama;to help;Kas sa saad mind aidata? — Can you help me? • Aitäh, et aitasid! — Thank you for helping!;ma aitan — I help. The person helped takes the partitive: aita mind — Help me.;;
+A1;word;Top 100 words;100 главных слов;ootama;to wait;Ma ootan sind. — I'm waiting for you. • Oota natuke! — Wait a moment!;ma ootan — I wait.;;
+A1;word;Top 100 words;100 главных слов;sõitma;to travel by vehicle, to drive, to ride;Me sõidame bussiga. — We're travelling by bus. • Ma sõidan homme Tartusse. — I'm going to Tartu tomorrow.;ma sõidan — I travel by vehicle/drive/ride.;;
+A1;word;Top 100 words;100 главных слов;inimene;person, human being;Ta on hea inimene. — He's a good person.;;;
+A1;word;Top 100 words;100 главных слов;sõber;friend;Ta on minu parim sõber. — He's my best friend.;;;
+A1;word;Top 100 words;100 главных слов;nimi;name;Mis su nimi on? — What's your name?;;;
+A1;word;Top 100 words;100 главных слов;aeg;time;Mul pole aega. — I don't have time. • Mis ajal sa tuled? — What time are you coming?;Forms: aja (genitive), aega (partitive). Mis ajal? — At what time? Mul pole aega. — I have no time.;;
+A1;word;Top 100 words;100 главных слов;päev;day;Head päeva! — Have a nice day!;;;
+A1;word;Top 100 words;100 главных слов;kell;"clock, watch; o'clock (for time)";Kell on viis. — It's five o'clock. • Mul on uus kell. — I have a new watch.;Can refer to a clock or watch. Kell kolm means at three o'clock.;;a1-time
+A1;word;Top 100 words;100 главных слов;kodu;home;Minu kodu on Tallinnas. — My home is in Tallinn.;;;
+A1;word;Top 100 words;100 главных слов;töö;work, job;Mul on palju tööd. — I have a lot of work to do.;;;
+A1;word;Top 100 words;100 главных слов;raha;money;Mul pole raha. — I don't have any money.;;;
+A1;word;Top 100 words;100 главных слов;vesi;water;Klaas vett, palun. — A glass of water, please.;;;
+A1;word;Top 100 words;100 главных слов;keel;language, tongue;Ma õpin eesti keelt. — I'm learning Estonian. • Ta näitas mulle keelt. — He stuck his tongue out at me.;Means both language and tongue. Forms: keele (genitive), keelt (partitive).;;
+A1;word;Top 100 words;100 главных слов;asi;thing, matter;See on tähtis asi. — This is an important matter.;;;
+A1;word;Top 100 words;100 главных слов;hea;good;See on hea raamat. — This is a good book. • Hea küll! — All right!;;;
+A1;word;Top 100 words;100 главных слов;halb;bad;Täna on halb ilm. — The weather is bad today.;;;
+A1;word;Top 100 words;100 главных слов;suur;big, large;Meil on suur maja. — We have a big house.;;;
+A1;word;Top 100 words;100 главных слов;väike;small;Mul on väike koer. — I have a small dog.;;;
+A1;word;Top 100 words;100 главных слов;üks;one;Mul on üks õde. — I have one sister.;;;
 A1;word;Question words;Вопросительные слова;milline;which, what kind of;Milline kleit on ilusam? — Which dress is prettier? • Milline on sinu lemmikvärv? — What's your favourite colour?;Also missugune. In everyday speech, mis is often used instead.;;a1-question-words
-A1;word;Pronouns;Местоимения;see;this, it;See on minu maja. — This is my house. • See raamat on huvitav. — This book is interesting.;Forms: seda (object), selle (genitive), sellega (with this). Plural: need (these).;;a1-pronouns
 A1;word;Pronouns;Местоимения;too;that, that one;See või too? — This one or that one?;;;
-A1;word;Basics;Основы;siin;here;Ma olen siin. — I'm here.;;;a1-here-there
-A1;word;Basics;Основы;seal;there;Pood on seal. — The shop is over there.;;;a1-here-there
 A1;word;Pronouns;Местоимения;mina;I;Mina olen Anna. — I'm Anna. • Mina ka! — Me too!;Short form: ma. Related forms: minu/mu (my), mind (me), mulle (to me), mul (I have, with on), minuga (with me).;;a1-pronouns
 A1;word;Pronouns;Местоимения;sina;you;Kas sina oled Mark? — Are you Mark? • Sina oled mu parim sõber. — You're my best friend.;Short form: sa. Related forms: sinu/su (your), sind (you, object), sulle (to you), sul (you have, with on), sinuga (with you).;;a1-pronouns
 A1;word;Pronouns;Местоимения;tema;he, she;Tema on minu õde. — She's my sister. • Tema auto on punane. — His car is red.;Short form: ta. Estonian does not distinguish he and she. Forms: tema (genitive), teda (object), talle (to him/her), tal (he/she has, with on), temaga (with him/her).;;a1-pronouns
 A1;word;Pronouns;Местоимения;meie;we;Meie oleme sõbrad. — We're friends. • Meie kodu on siin lähedal. — Our home is nearby.;Short form: me. Also means our. Forms: meid (us), meile (to us), meil (we have, with on), meiega (with us).;;a1-pronouns
 A1;word;Pronouns;Местоимения;teie;you (plural, polite);Kas teie olete arst? — Are you a doctor? • Kas see on teie kott? — Is this your bag?;"Short form: te. Used both for plural you and polite singular you; can also mean your. Forms: teid, teile, teil and teiega.";;a1-pronouns
 A1;word;Pronouns;Местоимения;nemad;they;Nemad elavad Tartus. — They live in Tartu. • Nemad on minu sõbrad. — They're my friends.;Short form: nad. Forms: nende (their), neid (them), neile (to them), neil (they have, with on), nendega (with them).;;a1-pronouns
-A1;word;Pronouns;Местоимения;minu;my;See on minu raamat. — This is my book. • Minu ema on arst. — My mother is a doctor.;Short form: mu.;;a1-pronouns
 A1;word;Pronouns;Местоимения;sinu;your;Kus on sinu kott? — Where's your bag? • Sinu eesti keel on väga hea. — Your Estonian is very good.;Short form: su.;;a1-pronouns
-A1;word;Pronouns;Местоимения;kõik;all, everyone, everything;Kõik on korras. — Everything is fine. • Kõik on siin. — Everyone is here.;Refers to all people (everyone) or all things (everything).;;
-A1;word;Pronouns;Местоимения;midagi;something, anything;Kas sa tahad midagi juua? — Would you like something to drink? • Ma ei taha midagi. — I don't want anything.;In a negative sentence, it means anything/nothing: ma ei näe midagi — I can't see anything.;;a2-indefinite
 A1;word;Pronouns;Местоимения;keegi;someone, anyone;Keegi koputab. — Someone is knocking. • Kas keegi on kodus? — Is anyone home?;In a negative sentence, keegi ei tea means nobody knows.;;a2-indefinite
 A1;word;Pronouns;Местоимения;iga;every, each;Ma jooksen iga päev. — I go running every day.;;;
-A1;word;Basics;Основы;palju;much, many, a lot;Mul on palju tööd. — I have a lot of work to do. • Palju õnne! — Congratulations! (Happy birthday!);Followed by the partitive: palju tööd (a lot of work), palju inimesi (many people).;;
 A1;word;Basics;Основы;vähe;little, few;Mul on vähe aega. — I don't have much time.;;;
-A1;word;Basics;Основы;natuke;a little;Ma räägin natuke eesti keelt. — I speak a little Estonian.;;;
-A1;word;Basics;Основы;väga;very;Väga hea! — Very good!;;;
-A1;word;Basics;Основы;ka;also, too;Mina tulen ka. — I'm coming too. • Ka mina tulen. — I'm coming as well.;;;
-A1;word;Basics;Основы;veel;still, yet, more;Kas sa tahad veel kohvi? — Would you like some more coffee? • Ma ei ole veel söönud. — I haven't eaten yet.;In negatives, often means yet: ma ei ole veel söönud — I haven't eaten yet.;;
-A1;word;Basics;Основы;juba;already;Ma olen juba kodus. — I'm already home. • Kas sa juba sõid? — Have you eaten already?;;;
-A1;word;Basics;Основы;ainult;only;Mul on ainult üks vend. — I only have one brother.;;;
 A1;word;Basics;Основы;võib-olla;maybe;Võib-olla homme. — Maybe tomorrow.;;;
 A1;word;Basics;Основы;muidugi;of course;Muidugi aitan! — Of course I'll help!;;;
-A1;word;Basics;Основы;asi;thing, matter;See on tähtis asi. — This is an important matter.;;;
 A1;word;Basics;Основы;koht;place;Kas see koht on vaba? — Is this seat available?;;;
 A1;word;Basics;Основы;elu;life;Elu on ilus. — Life is beautiful.;;;
-A1;word;Greetings and politeness;Вежливость;tere;hello;Tere, kuidas läheb? — Hi, how are you? • Tere hommikust! — Good morning!;;;
 A1;word;Greetings and politeness;Вежливость;tervist;hello;Tervist, härra Kask! — Hello, Mr Kask!;A greeting for any time of day, literally '(I wish you) health'. After a sneeze, Estonians usually say Terviseks!;;
-A1;word;Greetings and politeness;Вежливость;aitäh;thank you;Aitäh abi eest! — Thank you for your help! • Aitäh, väga maitsev! — Thank you, it was delicious!;;;
 A1;word;Greetings and politeness;Вежливость;tänan;thank you;Tänan väga! — Thank you very much!;A little more formal than aitäh.;;
-A1;word;Greetings and politeness;Вежливость;palun;"please; here you are; you're welcome";Üks kohv, palun. — One coffee, please. • Palun, võtke istet. — Please have a seat.;Also a reply to aitäh (thank you): palun — you're welcome.;;
-A1;word;Greetings and politeness;Вежливость;vabandust;sorry, excuse me;Vabandust, kus on jaam? — Excuse me, where is the station? • Vabandust, ma hilinesin. — Sorry I'm late.;;;
-A1;word;Greetings and politeness;Вежливость;nägemist;goodbye;Nägemist, homseni! — Goodbye, see you tomorrow!;;;
 A1;word;Greetings and politeness;Вежливость;kohtumiseni;see you;Kohtumiseni reedel! — See you on Friday!;;;
 A1;word;Greetings and politeness;Вежливость;terviseks;"cheers!; bless you!";Terviseks! — Cheers!;;;
 A1;word;Greetings and politeness;Вежливость;appi;help!;Appi! Aidake! — Help! Somebody help!;;;
 A1;word;Numbers;Числа;null;zero;Telefoninumber algab nulliga. — The phone number starts with zero.;;;
-A1;word;Numbers;Числа;üks;one;Mul on üks õde. — I have one sister.;;;
 A1;word;Numbers;Числа;kaks;two;Mul on kaks kassi. — I have two cats.;;;
 A1;word;Numbers;Числа;kolm;three;Meil on kolm last. — We have three children.;;;
 A1;word;Numbers;Числа;neli;four;Kell on neli. — It's four o'clock.;;;
@@ -77,8 +140,6 @@ A1;word;Numbers;Числа;teine;second, another;Ma elan teisel korrusel. — I 
 A1;word;Numbers;Числа;kolmas;third;Täna on kolmas mai. — Today is the third of May.;;;a1-numbers
 A1;word;Numbers;Числа;pool;half;Kell on pool kaks. — It's half past one. • Pool leiba, palun. — Half a loaf of bread, please.;When telling time, pool kaks means 1:30 (half past one), not 2:30.;;
 A1;word;Numbers;Числа;number;number;Mis on sinu telefoninumber? — What's your phone number?;;;
-A1;word;Time;Время;aeg;time;Mul pole aega. — I don't have time. • Mis ajal sa tuled? — What time are you coming?;Forms: aja (genitive), aega (partitive). Mis ajal? — At what time? Mul pole aega. — I have no time.;;
-A1;word;Time;Время;päev;day;Head päeva! — Have a nice day!;;;
 A1;word;Time;Время;öö;night;Head ööd! — Good night!;;;a1-days-months
 A1;word;Time;Время;hommik;morning;Hommik on külm. — It's a cold morning.;;;a1-days-months
 A1;word;Time;Время;lõuna;lunch, midday, south;Lõunal sööme koos. — We'll eat lunch together. • Lähme lõunale! — Let's go for lunch! • Tartu on Tallinnast lõunas. — Tartu is south of Tallinn.;;;
@@ -88,11 +149,6 @@ A1;word;Time;Время;kuu;month, moon;Ma maksan üüri kord kuus. — I pay re
 A1;word;Time;Время;aasta;year;Head uut aastat! — Happy New Year!;;;
 A1;word;Time;Время;tund;hour, lesson;Ma ootan juba tund aega. — I've been waiting for an hour already. • Eesti keele tund algab kell kümme. — The Estonian lesson starts at ten.;;;
 A1;word;Time;Время;minut;minute;Oota üks minut. — Wait a minute.;;;
-A1;word;Time;Время;kell;"clock, watch; o'clock (for time)";Kell on viis. — It's five o'clock. • Mul on uus kell. — I have a new watch.;Can refer to a clock or watch. Kell kolm means at three o'clock.;;a1-time
-A1;word;Time;Время;täna;today;Täna on reede. — Today is Friday. • Täna õhtul lähen kinno. — I'm going to the cinema this evening.;;;a1-days-months
-A1;word;Time;Время;homme;tomorrow;Homme on puhkepäev. — Tomorrow is a day off.;;;a1-days-months
-A1;word;Time;Время;eile;yesterday;Eile sadas vihma. — It rained yesterday.;;;a1-days-months
-A1;word;Time;Время;nüüd;now, by now;Nüüd ma saan aru. — Now I understand.;;;
 A1;word;Time;Время;praegu;right now, at the moment;Ma olen praegu tööl. — I'm at work right now.;;;
 A1;word;Time;Время;kohe;right away, in a moment;Ma tulen kohe. — I'll be right there.;;;
 A1;word;Time;Время;varsti;soon;Varsti on suvi. — Summer will be here soon.;;;a2-adverbs
@@ -117,7 +173,6 @@ A1;word;Days and seasons;Дни и времена года;kevad;spring;Kevad on
 A1;word;Days and seasons;Дни и времена года;suvi;summer;Suvi on soe. — Summer is warm.;;;a1-days-months
 A1;word;Days and seasons;Дни и времена года;sügis;autumn;Sügisel on palju vihma. — It rains a lot in autumn.;;;a1-days-months
 A1;word;Days and seasons;Дни и времена года;talv;winter;Talv on pikk ja külm. — Winter is long and cold.;;;a1-days-months
-A1;word;Family and people;Семья и люди;inimene;person, human being;Ta on hea inimene. — He's a good person.;;;
 A1;word;Family and people;Семья и люди;mees;man, husband;See mees on minu isa. — That man is my father.;;;
 A1;word;Family and people;Семья и люди;naine;woman, wife;Minu naine on õpetaja. — My wife is a teacher.;;;
 A1;word;Family and people;Семья и люди;laps;child;Laps magab. — The child is sleeping.;;;
@@ -133,10 +188,7 @@ A1;word;Family and people;Семья и люди;vend;brother;Mu vend elab Soome
 A1;word;Family and people;Семья и люди;õde;sister;Mul on kaks õde. — I have two sisters.;Can also mean a nurse (especially in compound forms).;;
 A1;word;Family and people;Семья и люди;vanaema;grandmother;Vanaema küpsetab kooki. — Grandma is baking a cake.;Compound: vana (old) + ema (mother).;;
 A1;word;Family and people;Семья и люди;vanaisa;grandfather;Vanaisa loeb ajalehte. — Grandpa is reading the newspaper.;Compound: vana (old) + isa (father).;;
-A1;word;Family and people;Семья и люди;sõber;friend;Ta on minu parim sõber. — He's my best friend.;;;
-A1;word;Family and people;Семья и люди;nimi;name;Mis su nimi on? — What's your name?;;;
 A1;word;Food and drinks;Еда и напитки;toit;food;Toit on valmis. — The food is ready.;;;
-A1;word;Food and drinks;Еда и напитки;vesi;water;Klaas vett, palun. — A glass of water, please.;;;
 A1;word;Food and drinks;Еда и напитки;piim;milk;Ma joon piima. — I drink milk.;;;
 A1;word;Food and drinks;Еда и напитки;kohv;coffee;Kas sa tahad kohvi? — Would you like some coffee?;;;
 A1;word;Food and drinks;Еда и напитки;tee;tea;Ma joon teed sidruniga. — I drink tea with lemon.;Also means road or way (a separate word with the same spelling).;tee (чай);
@@ -169,7 +221,6 @@ A1;word;Food and drinks;Еда и напитки;köögivili;vegetable;Köögivi
 A1;word;Food and drinks;Еда и напитки;hommikusöök;breakfast;Hommikusöök on valmis. — Breakfast is ready.;Compound: hommik (morning) + söök (meal).;;
 A1;word;Food and drinks;Еда и напитки;lõunasöök;lunch;Lõunasöök on kell kaksteist. — Lunch is at twelve.;Compound: lõuna (lunch, midday) + söök (meal).;;
 A1;word;Food and drinks;Еда и напитки;õhtusöök;dinner;Mis on õhtusöögiks? — What's for dinner?;Compound: õhtu (evening) + söök (meal).;;
-A1;word;Home;Дом;kodu;home;Minu kodu on Tallinnas. — My home is in Tallinn.;;;
 A1;word;Home;Дом;kodus;at home;Ma olen kodus. — I'm at home.;Location form of kodu (home).;;a1-here-there
 A1;word;Home;Дом;koju;(to) home;Ma lähen koju. — I'm going home.;Directional form of kodu (home).;;a1-here-there
 A1;word;Home;Дом;maja;house, building;See maja on vana. — This house is old.;;;
@@ -230,12 +281,7 @@ A1;word;Colours;Цвета;kollane;yellow;Päike on kollane. — The sun is yell
 A1;word;Colours;Цвета;hall;grey;Täna on hall ilm. — It's grey and overcast today.;;;
 A1;word;Colours;Цвета;pruun;brown;Tal on pruunid silmad. — He has brown eyes.;;;
 A1;word;Colours;Цвета;roosa;pink;Tüdrukul on roosa kleit. — The girl has a pink dress.;;;
-A1;word;Descriptions;Описание;hea;good;See on hea raamat. — This is a good book. • Hea küll! — All right!;;;
-A1;word;Descriptions;Описание;halb;bad;Täna on halb ilm. — The weather is bad today.;;;
-A1;word;Descriptions;Описание;hästi;well;Sa räägid hästi eesti keelt. — You speak Estonian well.;;;
 A1;word;Descriptions;Описание;halvasti;badly;Ma magasin halvasti. — I slept badly.;;;a2-adverbs
-A1;word;Descriptions;Описание;suur;big, large;Meil on suur maja. — We have a big house.;;;
-A1;word;Descriptions;Описание;väike;small;Mul on väike koer. — I have a small dog.;;;
 A1;word;Descriptions;Описание;uus;new;Mul on uus telefon. — I have a new phone.;;;
 A1;word;Descriptions;Описание;vana;old;See auto on vana. — This car is old.;;;
 A1;word;Descriptions;Описание;noor;young;Ta on veel noor. — He's still young.;;;
@@ -260,47 +306,18 @@ A1;word;Descriptions;Описание;haige;ill, sick;Ma olen haige. — I'm ill
 A1;word;Descriptions;Описание;terve;healthy, whole;Laps on jälle terve. — The child is healthy again.;;;
 A1;word;Descriptions;Описание;valmis;ready;Söök on valmis. — The food is ready.;;;
 A1;word;Descriptions;Описание;vaba;free;Kas see koht on vaba? — Is this seat free?;;;
-A1;word;Verbs and actions;Действия;olema;to be;Ma olen eestlane. — I'm Estonian. • Siin on pood. — There's a shop here.;"ma olen — I am; sa oled — you are; ta on — he/she is; ma olin — I was; ei ole/pole — am/is/are not.";;a1-olema
-A1;word;Verbs and actions;Действия;minema;to go;Ma lähen tööle. — I'm going to work. • Kuidas läheb? — How are things going?;"ma lähen — I go/am going; ma läksin — I went; mine! — Go!";;a1-infinitives
-A1;word;Verbs and actions;Действия;tulema;to come;Tule siia! — Come here!;ma tulen — I come/am coming.;;a1-infinitives
-A1;word;Verbs and actions;Действия;tegema;to do, to make;Mida sa teed? — What are you doing? • Ma teen süüa. — I'm cooking.;"ma teen — I do/make; ma tegin — I did/made; tee! — Do it!";;
-A1;word;Verbs and actions;Действия;saama;to get, to be able to, to become;Kas ma saan aidata? — Can I help? • Ma sain kingituse. — I got a present. • Temast saab arst. — He's going to become a doctor.;"ma saan — I get/can. Saan aru means I understand; temast saab means he/she will become.";;a1-infinitives
-A1;word;Verbs and actions;Действия;tahtma;to want;Ma tahan süüa. — I want to eat. • Ma tahan koju. — I want to go home.;ma tahan — I want. Followed by a -da infinitive: tahan süüa — I want to eat.;;a1-infinitives
-A1;word;Verbs and actions;Действия;võima;"to be allowed to; can, may";Kas ma võin sisse tulla? — May I come in? • Kas ma võin akna avada? — May I open the window?;"ma võin — I may/can; võib — it is allowed. Compare oskama (have a skill) and saama (be able to).";;a1-infinitives
-A1;word;Verbs and actions;Действия;pidama;"to have to; must";Ma pean minema. — I have to go. • Sa pead puhkama. — You need to rest.;ma pean — I must/have to. Followed by a -ma infinitive: pean minema — I have to go.;;a1-infinitives
-A1;word;Verbs and actions;Действия;oskama;to know how to, to be able to;Kas sa oskad ujuda? — Can you swim? • Ma oskan natuke eesti keelt. — I speak a little Estonian.;ma oskan — I know how to. Oskan eesti keelt means I speak/know Estonian.;;a1-infinitives
-A1;word;Verbs and actions;Действия;teadma;to know (a fact);Ma ei tea. — I don't know. • Kas sa tead, kus ta elab? — Do you know where he lives?;"ma tean — I know. Teadma is for facts; tundma is for knowing a person or being familiar with something.";;
 A1;word;Verbs and actions;Действия;armastama;to love;Ma armastan sind. — I love you.;ma armastan — I love.;;a1-infinitives
-A1;word;Verbs and actions;Действия;meeldima;to like;Mulle meeldib muusika. — I like music. • Kas sulle meeldib siin? — Do you like it here?;mulle meeldib — I like (literally: it pleases me). The person liking something takes an -le form.;;a1-infinitives
-A1;word;Verbs and actions;Действия;elama;to live;Ma elan Tallinnas. — I live in Tallinn.;ma elan — I live.;;
-A1;word;Verbs and actions;Действия;töötama;to work;Ta töötab haiglas. — She works at a hospital.;ma töötan — I work.;;
-A1;word;Verbs and actions;Действия;õppima;to learn, to study;Ma õpin eesti keelt. — I'm learning Estonian. • Ma õpin ülikoolis. — I'm studying at university.;ma õpin — I study/am learning.;;a1-infinitives
 A1;word;Verbs and actions;Действия;lugema;to read;Ma loen raamatut. — I'm reading a book.;ma loen — I read.;;
 A1;word;Verbs and actions;Действия;kirjutama;to write;Ma kirjutan kirja. — I'm writing a letter.;ma kirjutan — I write.;;
-A1;word;Verbs and actions;Действия;rääkima;to speak, to talk;Kas sa räägid inglise keelt? — Do you speak English? • Räägi aeglasemalt, palun. — Please speak more slowly.;ma räägin — I speak/am talking.;;
-A1;word;Verbs and actions;Действия;ütlema;to say, to tell;Mida sa ütlesid? — What did you say? • Ütle, palun, kus on jaam. — Please tell me where the station is.;ma ütlen — I say/tell.;;
-A1;word;Verbs and actions;Действия;küsima;to ask;Võin ma küsida? — May I ask a question?;ma küsin — I ask.;;
 A1;word;Verbs and actions;Действия;vastama;to answer;Palun vasta küsimusele. — Please answer the question.;ma vastan — I answer.;;
 A1;word;Verbs and actions;Действия;kuulama;to listen;Ma kuulan muusikat. — I'm listening to music.;ma kuulan — I listen.;;
-A1;word;Verbs and actions;Действия;nägema;to see;Ma näen sind. — I can see you. • Head nägemist! — Goodbye!;ma näen — I see.;;
 A1;word;Verbs and actions;Действия;vaatama;to look at, to watch;Me vaatame filmi. — We're watching a film.;ma vaatan — I look/am watching.;;
-A1;word;Verbs and actions;Действия;sööma;to eat;Mida sa sööd? — What are you eating?;ma söön — I eat.;;
-A1;word;Verbs and actions;Действия;jooma;to drink;Ma joon vett. — I'm drinking water.;ma joon — I drink.;;
 A1;word;Verbs and actions;Действия;magama;to sleep;Laps magab. — The child is sleeping.;ma magan — I sleep.;;
 A1;word;Verbs and actions;Действия;istuma;to sit;Istu, palun. — Please sit down.;ma istun — I sit.;;
 A1;word;Verbs and actions;Действия;seisma;to stand;Ta seisab akna juures. — He's standing by the window.;ma seisan — I stand.;;
-A1;word;Verbs and actions;Действия;käima;to go regularly, to attend, to visit;Ma käin iga päev tööl. — I go to work every day. • Ma käin poes. — I go to the shop.;ma käin — I go regularly/visit. Käin poes can mean I'm popping to the shop (and coming back).;;
 A1;word;Verbs and actions;Действия;jooksma;to run;Ta jookseb pargis. — She's running in the park.;ma jooksen — I run.;;
-A1;word;Verbs and actions;Действия;sõitma;to travel by vehicle, to drive, to ride;Me sõidame bussiga. — We're travelling by bus. • Ma sõidan homme Tartusse. — I'm going to Tartu tomorrow.;ma sõidan — I travel by vehicle/drive/ride.;;
-A1;word;Verbs and actions;Действия;ostma;to buy;Ma ostan leiba. — I'm buying bread.;ma ostan — I buy.;;
-A1;word;Verbs and actions;Действия;maksma;to pay, to cost;Kui palju see maksab? — How much does it cost? • Kas ma saan kaardiga maksta? — Can I pay by card?;"ma maksan — I pay; see maksab — it costs.";;
-A1;word;Verbs and actions;Действия;andma;to give;Anna mulle pliiats. — Give me a pencil. • Anna andeks! — Sorry!;"ma annan — I give; anna! — Give!; anna andeks — Forgive me!/Sorry!";;
-A1;word;Verbs and actions;Действия;võtma;to take;Võta üks komm. — Have a sweet. • Võta aega! — Take your time!;ma võtan — I take.;;
-A1;word;Verbs and actions;Действия;panema;to put, to place;Pane raamat lauale. — Put the book on the table. • Pane jope selga. — Put your jacket on.;ma panen — I put/place.;;
 A1;word;Verbs and actions;Действия;avama;to open;Ava uks! — Open the door!;ma avan — I open.;;
 A1;word;Verbs and actions;Действия;helistama;to call, to phone;Ma helistan sulle õhtul. — I'll call you this evening. • Helista mulle! — Call me!;ma helistan — I call. The person you call takes an -le form: helistan emale — I call Mum.;;
-A1;word;Verbs and actions;Действия;ootama;to wait;Ma ootan sind. — I'm waiting for you. • Oota natuke! — Wait a moment!;ma ootan — I wait.;;
-A1;word;Verbs and actions;Действия;aitama;to help;Kas sa saad mind aidata? — Can you help me? • Aitäh, et aitasid! — Thank you for helping!;ma aitan — I help. The person helped takes the partitive: aita mind — Help me.;;
 A1;word;Verbs and actions;Действия;mängima;to play;Lapsed mängivad õues. — The children are playing outside.;ma mängin — I play.;;
 A1;word;Verbs and actions;Действия;laulma;to sing;Ta laulab hästi. — She sings well.;ma laulan — I sing.;;
 A1;word;Verbs and actions;Действия;ujuma;to swim;Ma ujun meres. — I'm swimming in the sea.;ma ujun — I swim.;;
@@ -366,11 +383,9 @@ A1;word;Animals;Животные;jänes;hare;Jänes jookseb kiiresti. — The ha
 A1;word;Animals;Животные;lind;bird;Ma näen lindu. — I can see a bird.;;;
 A1;word;Animals;Животные;hiir;mouse;Kass püüab hiirt. — The cat is catching a mouse.;;;
 A1;word;Animals;Животные;põder;moose (European elk);Teel oli põder. — There was a moose on the road.;;;
-A1;word;Work and study;Работа и учёба;töö;work, job;Mul on palju tööd. — I have a lot of work to do.;;;
 A1;word;Work and study;Работа и учёба;õpetaja;teacher;Õpetaja on klassis. — The teacher is in the classroom.;;;a2-word-formation
 A1;word;Work and study;Работа и учёба;õpilane;pupil, student;Õpilane kirjutab. — The student is writing.;;;
 A1;word;Work and study;Работа и учёба;raamat;book;See raamat on huvitav. — This book is interesting.;;;
-A1;word;Work and study;Работа и учёба;keel;language, tongue;Ma õpin eesti keelt. — I'm learning Estonian. • Ta näitas mulle keelt. — He stuck his tongue out at me.;Means both language and tongue. Forms: keele (genitive), keelt (partitive).;;
 A1;word;Work and study;Работа и учёба;sõna;word;Mida see sõna tähendab? — What does this word mean?;;;
 A1;word;Work and study;Работа и учёба;küsimus;question;Mul on küsimus. — I have a question.;;;
 A1;word;Work and study;Работа и учёба;vastus;answer;Vastus on õige. — That's the correct answer.;;;
@@ -379,7 +394,6 @@ A1;word;Work and study;Работа и учёба;telefon;phone;Kus on mu telefo
 A1;word;Work and study;Работа и учёба;kiri;letter;Ma sain kirja. — I received a letter.;;;
 A1;word;Work and study;Работа и учёба;paber;paper;Anna mulle paberit. — Give me some paper, please.;;;
 A1;word;Work and study;Работа и учёба;pastakas;pen;Kas sul on pastakat? — Do you have a pen?;;;
-A1;word;Shopping;Покупки;raha;money;Mul pole raha. — I don't have any money.;;;
 A1;word;Shopping;Покупки;hind;price;Mis on hind? — What's the price?;;;
 A1;word;Shopping;Покупки;euro;euro;See maksab viis eurot. — It costs five euros.;;;
 A1;word;Shopping;Покупки;kott;bag;Mu kott on raske. — My bag is heavy.;;;
@@ -713,8 +727,6 @@ A2;word;Linking words;Слова-связки;üksi;alone;Ta elab üksi. — He 
 A2;word;Linking words;Слова-связки;kiiresti;quickly;Tule kiiresti! — Come quickly!;;;a2-adverbs
 A2;word;Linking words;Слова-связки;aeglaselt;slowly;Räägi aeglaselt, palun. — Speak slowly, please.;;;a2-adverbs
 A2;word;Linking words;Слова-связки;vaikselt;quietly;Räägi vaikselt, laps magab. — Speak quietly, the baby's asleep.;;;a2-adverbs
-A2;word;Linking words;Слова-связки;siis;then;Siis me läksime koju. — Then we went home.;;;
-A2;word;Linking words;Слова-связки;nii;so, like this;Ära ole nii kurb. — Don't be so sad.;;;
 A2;word;Linking words;Слова-связки;liiga;too;See on liiga kallis. — It's too expensive.;;;
 A2;word;Linking words;Слова-связки;rohkem;more;Söö rohkem puuvilju. — Eat more fruit.;;;a2-adverbs
 A2;word;Linking words;Слова-связки;vähem;less;Joo vähem kohvi. — Drink less coffee.;;;a2-adverbs
@@ -1420,13 +1432,11 @@ A1;word;Pronouns;Местоимения;teda;him, her;Kas sa tunned teda? — Do
 A1;word;Pronouns;Местоимения;meid;us;Oota meid! — Wait for us! • Aita meid, palun. — Please help us.;Partitive object form of meie (we). In Estonian, Help us! is Aita meid!;;a1-pronouns
 A1;word;Pronouns;Местоимения;teid;"you (object; plural or polite)";Tänan teid! — Thank you! • Ma kuulen teid hästi. — I can hear you clearly.;Partitive object form of teie (you, plural or polite).;;a1-pronouns
 A1;word;Pronouns;Местоимения;neid;them;Ma näen neid. — I can see them. • Ma ootan neid kell viis. — I'm waiting for them at five.;Partitive object form of nemad (they). Compare nende (their).;;a1-pronouns
-A1;word;Pronouns;Местоимения;mulle;to me;Anna mulle vett, palun. — Please give me some water. • Mulle meeldib see. — I like this.;Short form of minule (to me).;;a1-pronouns
 A1;word;Pronouns;Местоимения;sulle;to you;Ma helistan sulle õhtul. — I'll call you this evening. • Kas sulle meeldib kohv? — Do you like coffee?;Short form of sinule (to you).;;a1-pronouns
 A1;word;Pronouns;Местоимения;talle;to him, to her;Ütle talle tere! — Say hello to him! • Talle meeldib lugeda. — She likes reading.;Short form of temale (to him/her).;;a1-pronouns
 A1;word;Pronouns;Местоимения;meile;to us;Tule meile külla! — Come and visit us! • Meile meeldib Tallinn. — We like Tallinn.;To whom? form of meie (we).;;a1-pronouns
 A1;word;Pronouns;Местоимения;teile;to you (plural, polite);Kas teile meeldib? — Do you like it? • Ma saadan teile kirja. — I'll send you a letter.;To whom? form of teie (you, plural or polite).;;a1-pronouns
 A1;word;Pronouns;Местоимения;neile;to them;Ma kirjutan neile. — I'll write to them. • Neile meeldib jalgpall. — They like football.;To whom? form of nemad (they).;;a1-pronouns
-A1;word;Pronouns;Местоимения;mul;"I have (with on); on me";Mul on kass. — I have a cat. • Mul ei ole aega. — I don't have time.;Short form of minul. Mul on means I have.;;a1-pronouns
 A1;word;Pronouns;Местоимения;sul;"you have (with on); on you";Kas sul on aega? — Do you have time? • Kuidas sul läheb? — How are you?;Short form of sinul. Sul on means you have.;;a1-pronouns
 A1;word;Pronouns;Местоимения;tal;he/she has (with on);Tal on kaks last. — She has two children. • Tal on täna sünnipäev. — It's his birthday today.;Short form of temal. Tal on means he/she has.;;a1-pronouns
 A1;word;Pronouns;Местоимения;meil;"we have (with on); at our place";Meil on uus korter. — We have a new flat. • Meil on külm. — We're cold.;A form of meie expressing possession: meil on — we have. Also a colloquial word for email.;meil (у нас);a1-pronouns
@@ -1443,7 +1453,6 @@ A1;word;Pronouns;Местоимения;su;your (short form);Mis su nimi on? —
 A1;word;Pronouns;Местоимения;seda;this, that (object form);Ma ei tea seda. — I don't know that. • Kas sa tahad seda? — Do you want this?;Partitive object form of see (this/that).;;
 A1;word;Pronouns;Местоимения;selle;of this, this one (as an object);Ma võtan selle. — I'll take this one. • Selle maja aknad on suured. — The windows of this house are big.;Genitive form of see (this/that). Ma võtan selle — I'll take this one.;;
 A1;word;Pronouns;Местоимения;sellega;with this;Mida ma sellega teen? — What should I do with this? • Olen sellega nõus. — I agree with that.;With what? form of see (this/that): with this/that.;;
-A1;word;Question words;Вопросительные слова;mida;what (object form);Mida sa teed? — What are you doing? • Mida te soovite? — What would you like?;Partitive object form of mis (what). Used with verbs: mida sa teed? — What are you doing?;;a1-question-words
 A1;word;Question words;Вопросительные слова;keda;who (object form), whom;Keda sa ootad? — Who are you waiting for? • Keda sa armastad? — Who do you love?;Who (object)? form of kes (who).;;a1-question-words
 A1;word;Question words;Вопросительные слова;kelle;whose;Kelle kott see on? — Whose bag is this? • Kelle juures sa elad? — Who do you live with?;Whose? form of kes (who).;;a1-question-words
 A1;word;Question words;Вопросительные слова;kellele;who ... to, to whom;Kellele sa helistad? — Who are you calling? • Kellele see kingitus on? — Who is this present for?;To whom? form of kes (who).;;a1-question-words
@@ -1465,19 +1474,12 @@ A1;phrase;Questions;Вопросы;kui palju kell on;what time is it;Vabandust, 
 A1;phrase;Questions;Вопросы;mitu inimest;how many people;Mitu inimest teid on? — How many of you are there?;;;a1-question-words
 A1;phrase;Questions;Вопросы;kellega koos;together with whom;Kellega koos sa elad? — Who do you live with?;;;a1-question-words
 A1;phrase;Questions;Вопросы;miks mitte;why not;Lähme kinno? Miks mitte! — Shall we go to the cinema? Why not!;;;a1-question-words
-A1;word;Pronouns;Местоимения;ma;I (short form);Ma olen kodus. — I'm at home. • Ma ei tea. — I don't know.;Short form of mina (I).;;a1-pronouns
-A1;word;Pronouns;Местоимения;sa;you (short form);Kas sa tuled? — Are you coming? • Kus sa elad? — Where do you live?;Short form of sina (you).;;a1-pronouns
-A1;word;Pronouns;Местоимения;ta;he, she (short form);Ta on minu sõber. — He's my friend. • Ta ei ole kodus. — He's not at home.;Short form of tema (he/she).;;a1-pronouns
-A1;word;Pronouns;Местоимения;me;we (short form);Me elame Tartus. — We live in Tartu. • Me läheme koju. — We're going home.;Short form of meie (we).;;a1-pronouns
-A1;word;Pronouns;Местоимения;te;you (plural, short form);Kas te räägite vene keelt? — Do you speak Russian? • Kuhu te lähete? — Where are you going?;Short form of teie (you, plural or polite).;;a1-pronouns
-A1;word;Pronouns;Местоимения;nad;they (short form);Nad on kodus. — They're at home. • Nad tulevad homme. — They're coming tomorrow.;Short form of nemad (they).;;a1-pronouns
 A1;word;Pronouns;Местоимения;oma;own;See on minu oma. — This belongs to me. • Võta oma kott! — Take your bag!;"Oma is a reflexive possessive for all persons: ma armastan oma ema — I love my mother; ta armastab oma ema — he/she loves his/her own mother.";;a1-pronouns
 A1;word;Pronouns;Местоимения;sama;same;Meil on sama auto. — We have the same car.;;;
 A1;word;Pronouns;Местоимения;selline;such, this kind of;Mulle meeldib selline ilm. — I like this kind of weather.;;;
 A1;word;Question words;Вопросительные слова;missugune;what kind of;Missugune ilm täna on? — What's the weather like today? • Missugune ta on? — What is he like?;Synonym: milline (which/what kind of). Formed from mis (what) + sugu (kind, type).;;a1-question-words
 A1;word;Pronouns;Местоимения;miski;"something; nothing (in negative statements)";Miski ei aita. — Nothing helps.;;;a2-indefinite
 A1;word;Pronouns;Местоимения;kogu;whole, entire;Ta magas kogu päeva. — He slept all day.;;;
-A1;word;Question words;Вопросительные слова;kas;"yes/no question marker; whether";Kas sa oled kodus? — Are you at home? • Kas sa räägid eesti keelt? — Do you speak Estonian?;Yes/no questions often use kas. Short replies can repeat the verb: Jah, räägin. — Yes, I do. Ei, ei räägi. — No, I don't.;;
 A1;word;Particles and connectors;Частицы и связки;ju;after all, you know (emphasis);See on ju lihtne! — It's easy, you know!;;;
 A1;word;Particles and connectors;Частицы и связки;ikka;still, nevertheless;Ma armastan sind ikka. — I still love you.;;;
 A1;word;Particles and connectors;Частицы и связки;just;exactly, just;Just nii! — Exactly!;;;
@@ -1492,7 +1494,6 @@ A1;word;Particles and connectors;Частицы и связки;üldse;at all, i
 A1;word;Particles and connectors;Частицы и связки;täpselt;exactly;Kell on täpselt kaks. — It's exactly two o'clock.;;;a2-adverbs
 A1;word;Particles and connectors;Частицы и связки;lihtsalt;simply, just;Ma lihtsalt puhkan. — I'm just resting.;;;a2-adverbs
 A1;word;Particles and connectors;Частицы и связки;kõige;(the) most (forms the superlative);See on kõige parem kohvik. — This is the best café.;;;a2-comparison
-A1;word;Particles and connectors;Частицы и связки;vaja;"needed; necessary";Mul on vaja abi. — I need help. • Mul on vaja minna. — I need to go.;Mul on vaja + a noun in the partitive (what is needed), or + a -da infinitive (what needs doing).;;
 A1;word;General concepts;Понятия;osa;part;See on ainult osa tööst. — This is only part of the work.;;;
 A1;word;General concepts;Понятия;paar;pair, couple, a few;Ma tulen paari minuti pärast. — I'll be there in a couple of minutes.;;;
 A1;word;General concepts;Понятия;tükk;piece;Üks tükk kooki, palun. — One slice of cake, please.;;;
@@ -1639,7 +1640,6 @@ A1;word;Verbs and actions;Действия;lõppema;to end, to finish;Tund lõpe
 A1;word;Verbs and actions;Действия;toimuma;to take place;Kontsert toimub pargis. — The concert is taking place in the park.;See toimub — it takes place.;;
 A1;word;Verbs and actions;Действия;astuma;to step, to enter;Astu sisse! — Come in!;Ma astun — I step/enter.;;
 A1;word;Verbs and actions;Действия;asuma;to be located;Kool asub kesklinnas. — The school is in the city centre.;See asub — it is located.;;
-A1;word;Verbs and actions;Действия;kuulma;to hear;Ma ei kuule sind. — I can't hear you.;Ma kuulen — I hear.;;
 A1;word;Verbs and actions;Действия;lendama;to fly;Lind lendab. — The bird is flying.;Ma lendan — I fly.;;
 A1;word;Verbs and actions;Действия;liikuma;to move;Auto ei liigu. — The car isn't moving.;Ma liigun — I move.;;
 A1;word;Verbs and actions;Действия;näitama;to show;Näita mulle pilti. — Show me the picture.;Ma näitan — I show.;;

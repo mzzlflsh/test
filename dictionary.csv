@@ -1,63 +1,126 @@
 level;type;topic;estonian;russian;english;example;notes;id;grammar
-A1;word;Основы;jah;да;yes;Jah, ma tulen. — Да, я приду.;;;
-A1;word;Основы;ei;нет, не;no, not;Ei, aitäh. — Нет, спасибо.;;;
-A1;word;Основы;ja;и;and;Mina ja sina. — Я и ты.;;;
-A1;word;Основы;või;или;or;Kas kohv või tee? — Кофе или чай?;;;
-A1;word;Основы;aga;но, а;but;Ilm on ilus, aga külm. — Погода хорошая, но холодная.;;;
-A1;word;Основы;sest;потому что;because;Ma jään koju, sest sajab vihma. — Я остаюсь дома, потому что идёт дождь.;;;a2-conjunctions
-A1;word;Основы;et;что, чтобы (союз);that, so that;Ma tean, et sa oled väsinud. — Я знаю, что ты устал. • Ma tulin, et sind aidata. — Я пришёл, чтобы тебе помочь.;;;a2-conjunctions
-A1;word;Основы;kui;если, когда, чем;if, when, than;Kui sul on aega, helista. — Если у тебя есть время, позвони. • Ta on pikem kui mina. — Он выше, чем я.;Три значения: если, когда, чем (в сравнении). Также в вопросах: kui palju? kui vana?;;a2-conjunctions
-A1;word;Вопросительные слова;mis;что, какой;what;Mis see on? — Что это? • Mis värvi see on? — Какого это цвета?;Значит и «что?», и «какой?». Формы: mida (что — делаешь, хочешь), mille (чего), millega (с чем), millest (о чём);;a1-question-words
-A1;word;Вопросительные слова;kes;кто;who;Kes see on? — Кто это? • Kes seal on? — Кто там?;Формы: keda (кого), kelle (чей), kellele (кому), kellel (у кого), kellega (с кем);;a1-question-words
-A1;word;Вопросительные слова;kus;где;where;Kus sa elad? — Где ты живёшь? • Kus on tualett? — Где туалет?;Ответ обычно с -s или -l: koolis, tööl;;a1-question-words
-A1;word;Вопросительные слова;kuhu;куда;where to;Kuhu sa lähed? — Куда ты идёшь? • Kuhu me läheme? — Куда мы идём?;Ответ обычно с -sse или -le: poodi, tööle, koju;;a1-question-words
-A1;word;Вопросительные слова;kust;откуда;where from;Kust sa tuled? — Откуда ты идёшь? • Kust sa pärit oled? — Откуда ты родом?;Ответ обычно с -st или -lt: poest, töölt;;a1-question-words
-A1;word;Вопросительные слова;millal;когда;when;Millal sa tuled? — Когда ты придёшь? • Millal pood kinni läheb? — Когда закрывается магазин?;Про точное время чаще спрашивают: mis kell?;;a1-question-words
-A1;word;Вопросительные слова;miks;почему;why;Miks sa naerad? — Почему ты смеёшься? • Miks sa ei tulnud? — Почему ты не пришёл?;Ответ: sest… — потому что…;;a1-question-words
-A1;word;Вопросительные слова;kuidas;как;how;Kuidas läheb? — Как дела? • Kuidas see eesti keeles on? — Как это по-эстонски?;;;a1-question-words
-A1;word;Вопросительные слова;mitu;сколько (штук);how many;Mitu last sul on? — Сколько у тебя детей? • Mitu piletit sa ostsid? — Сколько билетов ты купил?;Сколько штук. После mitu — единственное число в osastav: mitu last, mitu korda;;a1-question-words
+A1;word;100 главных слов;tere;привет, здравствуйте;hello;Tere, kuidas läheb? — Привет, как дела? • Tere hommikust! — Доброе утро!;;;
+A1;word;100 главных слов;aitäh;спасибо;thank you;Aitäh abi eest! — Спасибо за помощь! • Aitäh, väga maitsev! — Спасибо, очень вкусно!;;;
+A1;word;100 главных слов;palun;пожалуйста;please, you're welcome;Üks kohv, palun. — Один кофе, пожалуйста. • Palun, võtke istet. — Пожалуйста, садитесь.;Также ответ на aitäh: palun — пожалуйста (не за что);;
+A1;word;100 главных слов;vabandust;извините;sorry, excuse me;Vabandust, kus on jaam? — Извините, где вокзал? • Vabandust, ma hilinesin. — Извините, я опоздал.;;;
+A1;word;100 главных слов;nägemist;до свидания;goodbye;Nägemist, homseni! — До свидания, до завтра!;;;
+A1;word;100 главных слов;jah;да;yes;Jah, ma tulen. — Да, я приду.;;;
+A1;word;100 главных слов;ei;нет, не;no, not;Ei, aitäh. — Нет, спасибо.;;;
+A1;word;100 главных слов;ma;я (краткая форма);I (short form);Ma olen kodus. — Я дома. • Ma ei tea. — Я не знаю.;Краткая форма от mina;;a1-pronouns
+A1;word;100 главных слов;sa;ты (краткая форма);you (short form);Kas sa tuled? — Ты придёшь? • Kus sa elad? — Где ты живёшь?;Краткая форма от sina;;a1-pronouns
+A1;word;100 главных слов;ta;он, она (краткая форма);he, she (short form);Ta on minu sõber. — Он мой друг. • Ta ei ole kodus. — Его нет дома.;Краткая форма от tema;;a1-pronouns
+A1;word;100 главных слов;me;мы (краткая форма);we (short form);Me elame Tartus. — Мы живём в Тарту. • Me läheme koju. — Мы идём домой.;Краткая форма от meie;;a1-pronouns
+A1;word;100 главных слов;te;вы (краткая форма);you (plural, short form);Kas te räägite vene keelt? — Вы говорите по-русски? • Kuhu te lähete? — Куда вы идёте?;Краткая форма от teie;;a1-pronouns
+A1;word;100 главных слов;nad;они (краткая форма);they (short form);Nad on kodus. — Они дома. • Nad tulevad homme. — Они придут завтра.;Краткая форма от nemad;;a1-pronouns
+A1;word;100 главных слов;see;это, этот;this, it;See on minu maja. — Это мой дом. • See raamat on huvitav. — Эта книга интересная.;Формы: seda (это — что?), selle (этого), sellega (с этим). Мн. ч.: need (эти);;a1-pronouns
+A1;word;100 главных слов;minu;мой, моя, моё;my;See on minu raamat. — Это моя книга. • Minu ema on arst. — Моя мама врач.;Краткая форма: mu;;a1-pronouns
+A1;word;100 главных слов;mul;у меня;at me (mul on — I have);Mul on kass. — У меня есть кошка. • Mul ei ole aega. — У меня нет времени.;Краткая форма от minul. Mul on — у меня есть;;a1-pronouns
+A1;word;100 главных слов;mulle;мне;to me;Anna mulle vett, palun. — Дай мне воды, пожалуйста. • Mulle meeldib see. — Мне это нравится.;Краткая форма от minule;;a1-pronouns
+A1;word;100 главных слов;kõik;все, всё;all, everything;Kõik on korras. — Всё в порядке. • Kõik on siin. — Все здесь.;И «все» (люди), и «всё»;;
+A1;word;100 главных слов;midagi;что-то, что-нибудь;something, anything;Kas sa tahad midagi juua? — Хочешь что-нибудь выпить? • Ma ei taha midagi. — Я ничего не хочу.;С отрицанием — «ничего»: ma ei näe midagi — я ничего не вижу;;a2-indefinite
+A1;word;100 главных слов;kas;ли (вопросительная частица);question particle (whether);Kas sa oled kodus? — Ты дома? • Kas sa räägid eesti keelt? — Ты говоришь по-эстонски?;Ответ повторяет глагол: «jah, räägin» или «ei, ei räägi»;;
+A1;word;100 главных слов;mis;что, какой;what;Mis see on? — Что это? • Mis värvi see on? — Какого это цвета?;Значит и «что?», и «какой?». Формы: mida (что — делаешь, хочешь), mille (чего), millega (с чем), millest (о чём);;a1-question-words
+A1;word;100 главных слов;mida;что? (делаешь, хочешь);what (object);Mida sa teed? — Что ты делаешь? • Mida te soovite? — Что вы желаете?;Форма «что?» (osastav) от mis — после глаголов: mida sa teed, mida sa tahad;;a1-question-words
+A1;word;100 главных слов;kes;кто;who;Kes see on? — Кто это? • Kes seal on? — Кто там?;Формы: keda (кого), kelle (чей), kellele (кому), kellel (у кого), kellega (с кем);;a1-question-words
+A1;word;100 главных слов;kus;где;where;Kus sa elad? — Где ты живёшь? • Kus on tualett? — Где туалет?;Ответ обычно с -s или -l: koolis, tööl;;a1-question-words
+A1;word;100 главных слов;kuhu;куда;where to;Kuhu sa lähed? — Куда ты идёшь? • Kuhu me läheme? — Куда мы идём?;Ответ обычно с -sse или -le: poodi, tööle, koju;;a1-question-words
+A1;word;100 главных слов;kust;откуда;where from;Kust sa tuled? — Откуда ты идёшь? • Kust sa pärit oled? — Откуда ты родом?;Ответ обычно с -st или -lt: poest, töölt;;a1-question-words
+A1;word;100 главных слов;millal;когда;when;Millal sa tuled? — Когда ты придёшь? • Millal pood kinni läheb? — Когда закрывается магазин?;Про точное время чаще спрашивают: mis kell?;;a1-question-words
+A1;word;100 главных слов;miks;почему;why;Miks sa naerad? — Почему ты смеёшься? • Miks sa ei tulnud? — Почему ты не пришёл?;Ответ: sest… — потому что…;;a1-question-words
+A1;word;100 главных слов;kuidas;как;how;Kuidas läheb? — Как дела? • Kuidas see eesti keeles on? — Как это по-эстонски?;;;a1-question-words
+A1;word;100 главных слов;mitu;сколько (штук);how many;Mitu last sul on? — Сколько у тебя детей? • Mitu piletit sa ostsid? — Сколько билетов ты купил?;Сколько штук. После mitu — единственное число в osastav: mitu last, mitu korda;;a1-question-words
+A1;word;100 главных слов;ja;и;and;Mina ja sina. — Я и ты.;;;
+A1;word;100 главных слов;aga;но, а;but;Ilm on ilus, aga külm. — Погода хорошая, но холодная.;;;
+A1;word;100 главных слов;või;или;or;Kas kohv või tee? — Кофе или чай?;;;
+A1;word;100 главных слов;sest;потому что;because;Ma jään koju, sest sajab vihma. — Я остаюсь дома, потому что идёт дождь.;;;a2-conjunctions
+A1;word;100 главных слов;et;что, чтобы (союз);that, so that;Ma tean, et sa oled väsinud. — Я знаю, что ты устал. • Ma tulin, et sind aidata. — Я пришёл, чтобы тебе помочь.;;;a2-conjunctions
+A1;word;100 главных слов;kui;если, когда, чем;if, when, than;Kui sul on aega, helista. — Если у тебя есть время, позвони. • Ta on pikem kui mina. — Он выше, чем я.;Три значения: если, когда, чем (в сравнении). Также в вопросах: kui palju? kui vana?;;a2-conjunctions
+A1;word;100 главных слов;ka;тоже, также;also, too;Mina tulen ka. — Я тоже приду. • Ka mina tulen. — И я приду.;;;
+A1;word;100 главных слов;veel;ещё;still, more, yet;Kas sa tahad veel kohvi? — Хочешь ещё кофе? • Ma ei ole veel söönud. — Я ещё не ел.;С отрицанием — «ещё не»: ma ei ole veel söönud;;
+A1;word;100 главных слов;juba;уже;already;Ma olen juba kodus. — Я уже дома. • Kas sa juba sõid? — Ты уже поел?;;;
+A1;word;100 главных слов;ainult;только;only;Mul on ainult üks vend. — У меня только один брат.;;;
+A1;word;100 главных слов;vaja;нужно, надо;necessary, needed;Mul on vaja abi. — Мне нужна помощь. • Mul on vaja minna. — Мне нужно идти.;mul on vaja + osastav (что?) или + форма на -da (что делать?);;
+A1;word;100 главных слов;siis;тогда, потом;then;Siis me läksime koju. — Потом мы пошли домой.;;;
+A1;word;100 главных слов;nii;так;so, like this;Ära ole nii kurb. — Не будь таким грустным.;;;
+A1;word;100 главных слов;siin;здесь;here;Ma olen siin. — Я здесь.;;;a1-here-there
+A1;word;100 главных слов;seal;там;there;Pood on seal. — Магазин там.;;;a1-here-there
+A1;word;100 главных слов;nüüd;сейчас, теперь;now;Nüüd ma saan aru. — Теперь я понимаю.;;;
+A1;word;100 главных слов;täna;сегодня;today;Täna on reede. — Сегодня пятница. • Täna õhtul lähen kinno. — Сегодня вечером иду в кино.;;;a1-days-months
+A1;word;100 главных слов;homme;завтра;tomorrow;Homme on puhkepäev. — Завтра выходной.;;;a1-days-months
+A1;word;100 главных слов;eile;вчера;yesterday;Eile sadas vihma. — Вчера шёл дождь.;;;a1-days-months
+A1;word;100 главных слов;väga;очень;very;Väga hea! — Очень хорошо!;;;
+A1;word;100 главных слов;palju;много;much, many, a lot;Mul on palju tööd. — У меня много работы. • Palju õnne! — Поздравляю! (с днём рождения);После palju — osastav: palju tööd, palju inimesi;;
+A1;word;100 главных слов;natuke;немного;a little;Ma räägin natuke eesti keelt. — Я немного говорю по-эстонски.;;;
+A1;word;100 главных слов;hästi;хорошо;well;Sa räägid hästi eesti keelt. — Ты хорошо говоришь по-эстонски.;;;
+A1;word;100 главных слов;olema;быть;to be;Ma olen eestlane. — Я эстонец. • Siin on pood. — Здесь есть магазин.;ma olen, sa oled, ta on. ma olin — я был. ei ole (pole) — нет;;a1-olema
+A1;word;100 главных слов;minema;идти, уходить;to go;Ma lähen tööle. — Я иду на работу. • Kuidas läheb? — Как дела? (букв. как идёт);ma lähen — я иду, ma läksin — я пошёл, mine! — иди!;;a1-infinitives
+A1;word;100 главных слов;tulema;приходить, идти (сюда);to come;Tule siia! — Иди сюда!;ma tulen — я прихожу;;a1-infinitives
+A1;word;100 главных слов;tegema;делать;to do, to make;Mida sa teed? — Что ты делаешь? • Ma teen süüa. — Я готовлю еду.;ma teen — я делаю, ma tegin — я сделал, tee! — делай!;;
+A1;word;100 главных слов;saama;получать, мочь, становиться;to get, can, to become;Kas ma saan aidata? — Могу я помочь? • Ma sain kingituse. — Я получил подарок. • Temast saab arst. — Он станет врачом.;ma saan — я получаю, я могу. saan aru — понимаю. temast saab — он станет;;a1-infinitives
+A1;word;100 главных слов;tahtma;хотеть;to want;Ma tahan süüa. — Я хочу есть. • Ma tahan koju. — Я хочу домой.;ma tahan — я хочу. С формой на -da: tahan süüa;;a1-infinitives
+A1;word;100 главных слов;võima;мочь (иметь право), можно;may, can;Kas ma võin sisse tulla? — Можно мне войти? • Kas ma võin akna avada? — Можно мне открыть окно?;ma võin — я могу, võib — можно. Сравните: oskama — уметь, saama — смочь;;a1-infinitives
+A1;word;100 главных слов;pidama;быть должным;must, to have to;Ma pean minema. — Мне надо идти. • Sa pead puhkama. — Тебе нужно отдохнуть.;ma pean — я должен. С формой на -ma: pean minema;;a1-infinitives
+A1;word;100 главных слов;oskama;уметь;to know how to, can;Kas sa oskad ujuda? — Ты умеешь плавать? • Ma oskan natuke eesti keelt. — Я немного знаю эстонский.;ma oskan — я умею. oskan eesti keelt — знаю эстонский;;a1-infinitives
+A1;word;100 главных слов;teadma;знать;to know;Ma ei tea. — Я не знаю. • Kas sa tead, kus ta elab? — Ты знаешь, где он живёт?;ma tean — я знаю. teadma — знать (факт), tundma — знать (человека);;
+A1;word;100 главных слов;meeldima;нравиться;to like;Mulle meeldib muusika. — Мне нравится музыка. • Kas sulle meeldib siin? — Тебе здесь нравится?;mulle meeldib — мне нравится. Кому — форма на -le;;a1-infinitives
+A1;word;100 главных слов;elama;жить;to live;Ma elan Tallinnas. — Я живу в Таллинне.;ma elan — я живу;;
+A1;word;100 главных слов;töötama;работать;to work;Ta töötab haiglas. — Она работает в больнице.;ma töötan — я работаю;;
+A1;word;100 главных слов;õppima;учиться, изучать;to study, to learn;Ma õpin eesti keelt. — Я учу эстонский язык. • Ma õpin ülikoolis. — Я учусь в университете.;ma õpin — я учусь;;a1-infinitives
+A1;word;100 главных слов;käima;ходить, бывать;to go (regularly), to visit;Ma käin iga päev tööl. — Я каждый день хожу на работу. • Ma käin poes. — Я схожу в магазин.;ma käin — я хожу. käin poes — схожу в магазин (и вернусь);;
+A1;word;100 главных слов;rääkima;говорить, разговаривать;to speak, to talk;Kas sa räägid inglise keelt? — Ты говоришь по-английски? • Räägi aeglasemalt, palun. — Говори медленнее, пожалуйста.;ma räägin — я говорю;;
+A1;word;100 главных слов;ütlema;сказать, говорить;to say, to tell;Mida sa ütlesid? — Что ты сказал? • Ütle, palun, kus on jaam. — Скажи, пожалуйста, где вокзал.;ma ütlen — я говорю, скажу;;
+A1;word;100 главных слов;küsima;спрашивать;to ask;Võin ma küsida? — Можно спросить?;ma küsin — я спрашиваю;;
+A1;word;100 главных слов;nägema;видеть;to see;Ma näen sind. — Я тебя вижу. • Kas sa näed seda? — Ты это видишь?;ma näen — я вижу;;
+A1;word;100 главных слов;kuulma;слышать;to hear;Ma ei kuule sind. — Я тебя не слышу.;ma kuulen — я слышу;;
+A1;word;100 главных слов;sööma;есть, кушать;to eat;Mida sa sööd? — Что ты ешь?;ma söön — я ем;;
+A1;word;100 главных слов;jooma;пить;to drink;Ma joon vett. — Я пью воду.;ma joon — я пью;;
+A1;word;100 главных слов;ostma;покупать;to buy;Ma ostan leiba. — Я покупаю хлеб.;ma ostan — я покупаю;;
+A1;word;100 главных слов;maksma;платить, стоить;to pay, to cost;Kui palju see maksab? — Сколько это стоит? • Kas ma saan kaardiga maksta? — Можно оплатить картой?;ma maksan — я плачу, see maksab — это стоит;;
+A1;word;100 главных слов;andma;давать;to give;Anna mulle pliiats. — Дай мне карандаш. • Anna andeks! — Прости!;ma annan — я даю, anna! — дай!, anna andeks — прости;;
+A1;word;100 главных слов;võtma;брать;to take;Võta üks komm. — Возьми одну конфету. • Võta palun see raamat. — Возьми, пожалуйста, эту книгу.;ma võtan — я беру;;
+A1;word;100 главных слов;panema;класть, ставить;to put;Pane raamat lauale. — Положи книгу на стол. • Pane jope selga. — Надень куртку.;ma panen — я кладу;;
+A1;word;100 главных слов;aitama;помогать;to help;Kas sa saad mind aidata? — Ты можешь мне помочь? • Aitäh, et aitasid! — Спасибо, что помог!;ma aitan — я помогаю. Кого — osastav: aita mind (помоги мне);;
+A1;word;100 главных слов;ootama;ждать;to wait;Ma ootan sind. — Я жду тебя. • Oota natuke! — Подожди немного!;ma ootan — я жду;;
+A1;word;100 главных слов;sõitma;ехать, ездить;to drive, to ride;Me sõidame bussiga. — Мы едем на автобусе. • Ma sõidan homme Tartusse. — Завтра я еду в Тарту.;ma sõidan — я еду;;
+A1;word;100 главных слов;inimene;человек;person, human;Ta on hea inimene. — Он хороший человек.;;;
+A1;word;100 главных слов;sõber;друг;friend;Ta on minu parim sõber. — Он мой лучший друг.;;;
+A1;word;100 главных слов;nimi;имя;name;Mis su nimi on? — Как тебя зовут?;;;
+A1;word;100 главных слов;aeg;время;time;Mul pole aega. — У меня нет времени. • Mis ajal sa tuled? — В какое время ты придёшь?;Формы: aja — mis ajal? (в какое время?), aega — mul pole aega (нет времени);;
+A1;word;100 главных слов;päev;день;day;Head päeva! — Хорошего дня!;;;
+A1;word;100 главных слов;kell;часы, время (который час);clock, o'clock;Kell on viis. — Сейчас пять часов. • Mul on uus kell. — У меня новые часы.;И часы (предмет), и время: kell kolm — в три часа;;a1-time
+A1;word;100 главных слов;kodu;дом (родной), жильё;home;Minu kodu on Tallinnas. — Мой дом в Таллинне.;;;
+A1;word;100 главных слов;töö;работа;work, job;Mul on palju tööd. — У меня много работы.;;;
+A1;word;100 главных слов;raha;деньги;money;Mul pole raha. — У меня нет денег.;;;
+A1;word;100 главных слов;vesi;вода;water;Klaas vett, palun. — Стакан воды, пожалуйста.;;;
+A1;word;100 главных слов;keel;язык;language, tongue;Ma õpin eesti keelt. — Я учу эстонский язык. • Ta näitas mulle keelt. — Он показал мне язык.;Два значения: язык (речь) и язык (во рту). Формы: keele, keelt;;
+A1;word;100 главных слов;asi;вещь, дело;thing, matter;See on tähtis asi. — Это важное дело.;;;
+A1;word;100 главных слов;hea;хороший;good;See on hea raamat. — Это хорошая книга. • Hea küll! — Ладно!;;;
+A1;word;100 главных слов;halb;плохой;bad;Täna on halb ilm. — Сегодня плохая погода.;;;
+A1;word;100 главных слов;suur;большой;big;Meil on suur maja. — У нас большой дом.;;;
+A1;word;100 главных слов;väike;маленький;small;Mul on väike koer. — У меня маленькая собака.;;;
+A1;word;100 главных слов;üks;один;one;Mul on üks õde. — У меня одна сестра.;;;
 A1;word;Вопросительные слова;milline;какой;which, what kind;Milline kleit on ilusam? — Какое платье красивее? • Milline on sinu lemmikvärv? — Какой твой любимый цвет?;Синоним: missugune. В разговоре часто говорят просто mis;;a1-question-words
-A1;word;Местоимения;see;это, этот;this, it;See on minu maja. — Это мой дом. • See raamat on huvitav. — Эта книга интересная.;Формы: seda (это — что?), selle (этого), sellega (с этим). Мн. ч.: need (эти);;a1-pronouns
 A1;word;Местоимения;too;тот;that;See või too? — Этот или тот?;;;
-A1;word;Основы;siin;здесь;here;Ma olen siin. — Я здесь.;;;a1-here-there
-A1;word;Основы;seal;там;there;Pood on seal. — Магазин там.;;;a1-here-there
 A1;word;Местоимения;mina;я;I;Mina olen Anna. — Я Анна. • Mina ka! — Я тоже!;Краткая форма: ma. Формы: minu, mu (мой), mind (меня), mulle (мне), mul (у меня), minuga (со мной);;a1-pronouns
 A1;word;Местоимения;sina;ты;you;Kas sina oled Mark? — Ты Марк? • Sina oled mu parim sõber. — Ты мой лучший друг.;Краткая форма: sa. Формы: sinu, su (твой), sind (тебя), sulle (тебе), sul (у тебя), sinuga (с тобой);;a1-pronouns
 A1;word;Местоимения;tema;он, она;he, she;Tema on minu õde. — Она моя сестра. • Tema auto on punane. — Его машина красная.;Краткая форма: ta. Род не различается. Формы: tema (его, её — чей?), teda (его, её — кого?), talle (ему, ей), tal (у него, у неё), temaga (с ним, с ней);;a1-pronouns
 A1;word;Местоимения;meie;мы;we;Meie oleme sõbrad. — Мы друзья. • Meie kodu on siin lähedal. — Наш дом здесь рядом.;Краткая форма: me. Также «наш»: meie kodu. Формы: meid (нас), meile (нам), meil (у нас), meiega (с нами);;a1-pronouns
 A1;word;Местоимения;teie;вы;you (plural, polite);Kas teie olete arst? — Вы врач? • Kas see on teie kott? — Это ваша сумка?;Краткая форма: te. Также вежливое «Вы» и «ваш». Формы: teid (вас), teile (вам), teil (у вас), teiega (с вами);;a1-pronouns
 A1;word;Местоимения;nemad;они;they;Nemad elavad Tartus. — Они живут в Тарту. • Nemad on minu sõbrad. — Они мои друзья.;Краткая форма: nad. Формы: nende (их — чей?), neid (их — кого?), neile (им), neil (у них), nendega (с ними);;a1-pronouns
-A1;word;Местоимения;minu;мой, моя, моё;my;See on minu raamat. — Это моя книга. • Minu ema on arst. — Моя мама врач.;Краткая форма: mu;;a1-pronouns
 A1;word;Местоимения;sinu;твой, твоя, твоё;your;Kus on sinu kott? — Где твоя сумка? • Sinu eesti keel on väga hea. — Твой эстонский очень хороший.;Краткая форма: su;;a1-pronouns
-A1;word;Местоимения;kõik;все, всё;all, everything;Kõik on korras. — Всё в порядке. • Kõik on siin. — Все здесь.;И «все» (люди), и «всё»;;
-A1;word;Местоимения;midagi;что-то, что-нибудь;something, anything;Kas sa tahad midagi juua? — Хочешь что-нибудь выпить? • Ma ei taha midagi. — Я ничего не хочу.;С отрицанием — «ничего»: ma ei näe midagi — я ничего не вижу;;a2-indefinite
 A1;word;Местоимения;keegi;кто-то, кто-нибудь;someone, anyone;Keegi koputab. — Кто-то стучит. • Kas keegi on kodus? — Дома кто-нибудь есть?;С отрицанием — «никто»: keegi ei tea — никто не знает;;a2-indefinite
 A1;word;Местоимения;iga;каждый;every, each;Ma jooksen iga päev. — Я бегаю каждый день.;;;
-A1;word;Основы;palju;много;much, many, a lot;Mul on palju tööd. — У меня много работы. • Palju õnne! — Поздравляю! (с днём рождения);После palju — osastav: palju tööd, palju inimesi;;
 A1;word;Основы;vähe;мало;little, few;Mul on vähe aega. — У меня мало времени.;;;
-A1;word;Основы;natuke;немного;a little;Ma räägin natuke eesti keelt. — Я немного говорю по-эстонски.;;;
-A1;word;Основы;väga;очень;very;Väga hea! — Очень хорошо!;;;
-A1;word;Основы;ka;тоже, также;also, too;Mina tulen ka. — Я тоже приду. • Ka mina tulen. — И я приду.;;;
-A1;word;Основы;veel;ещё;still, more, yet;Kas sa tahad veel kohvi? — Хочешь ещё кофе? • Ma ei ole veel söönud. — Я ещё не ел.;С отрицанием — «ещё не»: ma ei ole veel söönud;;
-A1;word;Основы;juba;уже;already;Ma olen juba kodus. — Я уже дома. • Kas sa juba sõid? — Ты уже поел?;;;
-A1;word;Основы;ainult;только;only;Mul on ainult üks vend. — У меня только один брат.;;;
 A1;word;Основы;võib-olla;может быть;maybe;Võib-olla homme. — Может быть, завтра.;;;
 A1;word;Основы;muidugi;конечно;of course;Muidugi aitan! — Конечно, помогу!;;;
-A1;word;Основы;asi;вещь, дело;thing, matter;See on tähtis asi. — Это важное дело.;;;
 A1;word;Основы;koht;место;place;Kas see koht on vaba? — Это место свободно?;;;
 A1;word;Основы;elu;жизнь;life;Elu on ilus. — Жизнь прекрасна.;;;
-A1;word;Вежливость;tere;привет, здравствуйте;hello;Tere, kuidas läheb? — Привет, как дела? • Tere hommikust! — Доброе утро!;;;
 A1;word;Вежливость;tervist;здравствуйте;hello (formal);Tervist, härra Kask! — Здравствуйте, господин Каск!;Приветствие в любое время дня, буквально «здоровья (желаю)». При чихании говорят Terviseks!;;
-A1;word;Вежливость;aitäh;спасибо;thank you;Aitäh abi eest! — Спасибо за помощь! • Aitäh, väga maitsev! — Спасибо, очень вкусно!;;;
 A1;word;Вежливость;tänan;благодарю;thank you (formal);Tänan väga! — Большое спасибо!;Более официально, чем aitäh;;
-A1;word;Вежливость;palun;пожалуйста;please, you're welcome;Üks kohv, palun. — Один кофе, пожалуйста. • Palun, võtke istet. — Пожалуйста, садитесь.;Также ответ на aitäh: palun — пожалуйста (не за что);;
-A1;word;Вежливость;vabandust;извините;sorry, excuse me;Vabandust, kus on jaam? — Извините, где вокзал? • Vabandust, ma hilinesin. — Извините, я опоздал.;;;
-A1;word;Вежливость;nägemist;до свидания;goodbye;Nägemist, homseni! — До свидания, до завтра!;;;
 A1;word;Вежливость;kohtumiseni;до встречи;see you;Kohtumiseni reedel! — До встречи в пятницу!;;;
 A1;word;Вежливость;terviseks;за здоровье (тост), будь здоров (при чихании);cheers, bless you;Terviseks! — За здоровье! (Будь здоров!);;;
 A1;word;Вежливость;appi;помогите!;help!;Appi! Aidake! — На помощь! Помогите!;;;
 A1;word;Числа;null;ноль;zero;Telefoninumber algab nulliga. — Номер телефона начинается с нуля.;;;
-A1;word;Числа;üks;один;one;Mul on üks õde. — У меня одна сестра.;;;
 A1;word;Числа;kaks;два;two;Mul on kaks kassi. — У меня две кошки.;;;
 A1;word;Числа;kolm;три;three;Meil on kolm last. — У нас трое детей.;;;
 A1;word;Числа;neli;четыре;four;Kell on neli. — Четыре часа.;;;
@@ -77,8 +140,6 @@ A1;word;Числа;teine;второй, другой;second, other;Ma elan teisel
 A1;word;Числа;kolmas;третий;third;Täna on kolmas mai. — Сегодня третье мая.;;;a1-numbers
 A1;word;Числа;pool;половина;half;Kell on pool kaks. — Половина второго. • Pool leiba, palun. — Полбуханки хлеба, пожалуйста.;Время: pool kaks — половина второго (1:30);;
 A1;word;Числа;number;номер, число;number;Mis on sinu telefoninumber? — Какой у тебя номер телефона?;;;
-A1;word;Время;aeg;время;time;Mul pole aega. — У меня нет времени. • Mis ajal sa tuled? — В какое время ты придёшь?;Формы: aja — mis ajal? (в какое время?), aega — mul pole aega (нет времени);;
-A1;word;Время;päev;день;day;Head päeva! — Хорошего дня!;;;
 A1;word;Время;öö;ночь;night;Head ööd! — Спокойной ночи!;;;a1-days-months
 A1;word;Время;hommik;утро;morning;Hommik on külm. — Утро холодное.;;;a1-days-months
 A1;word;Время;lõuna;обед, полдень, юг;lunchtime, noon, south;Lõunal sööme koos. — В обед поедим вместе. • Lähme lõunale! — Пойдём на обед! • Tartu on Tallinnast lõunas. — Тарту к югу от Таллина.;;;
@@ -88,11 +149,6 @@ A1;word;Время;kuu;месяц, луна;month, moon;Ma maksan üüri kord ku
 A1;word;Время;aasta;год;year;Head uut aastat! — С Новым годом!;;;
 A1;word;Время;tund;час, урок;hour, lesson;Ma ootan juba tund aega. — Я жду уже час. • Eesti keele tund algab kell kümme. — Урок эстонского начинается в десять.;;;
 A1;word;Время;minut;минута;minute;Oota üks minut. — Подожди минуту.;;;
-A1;word;Время;kell;часы, время (который час);clock, o'clock;Kell on viis. — Сейчас пять часов. • Mul on uus kell. — У меня новые часы.;И часы (предмет), и время: kell kolm — в три часа;;a1-time
-A1;word;Время;täna;сегодня;today;Täna on reede. — Сегодня пятница. • Täna õhtul lähen kinno. — Сегодня вечером иду в кино.;;;a1-days-months
-A1;word;Время;homme;завтра;tomorrow;Homme on puhkepäev. — Завтра выходной.;;;a1-days-months
-A1;word;Время;eile;вчера;yesterday;Eile sadas vihma. — Вчера шёл дождь.;;;a1-days-months
-A1;word;Время;nüüd;сейчас, теперь;now;Nüüd ma saan aru. — Теперь я понимаю.;;;
 A1;word;Время;praegu;сейчас, в данный момент;right now, at the moment;Ma olen praegu tööl. — Я сейчас на работе.;;;
 A1;word;Время;kohe;сразу, сейчас же;right away;Ma tulen kohe. — Я сейчас приду.;;;
 A1;word;Время;varsti;скоро;soon;Varsti on suvi. — Скоро лето.;;;a2-adverbs
@@ -117,7 +173,6 @@ A1;word;Дни и времена года;kevad;весна;spring;Kevad on tulnu
 A1;word;Дни и времена года;suvi;лето;summer;Suvi on soe. — Лето тёплое.;;;a1-days-months
 A1;word;Дни и времена года;sügis;осень;autumn;Sügisel on palju vihma. — Осенью много дождя.;;;a1-days-months
 A1;word;Дни и времена года;talv;зима;winter;Talv on pikk ja külm. — Зима длинная и холодная.;;;a1-days-months
-A1;word;Семья и люди;inimene;человек;person, human;Ta on hea inimene. — Он хороший человек.;;;
 A1;word;Семья и люди;mees;мужчина, муж;man, husband;See mees on minu isa. — Этот мужчина — мой отец.;;;
 A1;word;Семья и люди;naine;женщина, жена;woman, wife;Minu naine on õpetaja. — Моя жена — учительница.;;;
 A1;word;Семья и люди;laps;ребёнок;child;Laps magab. — Ребёнок спит.;;;
@@ -133,10 +188,7 @@ A1;word;Семья и люди;vend;брат;brother;Mu vend elab Soomes. — М
 A1;word;Семья и люди;õde;сестра;sister;Mul on kaks õde. — У меня две сестры.;Также: медсестра;;
 A1;word;Семья и люди;vanaema;бабушка;grandmother;Vanaema küpsetab kooki. — Бабушка печёт пирог.;Состоит из: vana (старый) + ema (мама);;
 A1;word;Семья и люди;vanaisa;дедушка;grandfather;Vanaisa loeb ajalehte. — Дедушка читает газету.;Состоит из: vana (старый) + isa (папа);;
-A1;word;Семья и люди;sõber;друг;friend;Ta on minu parim sõber. — Он мой лучший друг.;;;
-A1;word;Семья и люди;nimi;имя;name;Mis su nimi on? — Как тебя зовут?;;;
 A1;word;Еда и напитки;toit;еда;food;Toit on valmis. — Еда готова.;;;
-A1;word;Еда и напитки;vesi;вода;water;Klaas vett, palun. — Стакан воды, пожалуйста.;;;
 A1;word;Еда и напитки;piim;молоко;milk;Ma joon piima. — Я пью молоко.;;;
 A1;word;Еда и напитки;kohv;кофе;coffee;Kas sa tahad kohvi? — Хочешь кофе?;;;
 A1;word;Еда и напитки;tee;чай;tea;Ma joon teed sidruniga. — Я пью чай с лимоном.;Также: дорога;tee (чай);
@@ -169,7 +221,6 @@ A1;word;Еда и напитки;köögivili;овощ;vegetable;Köögiviljad on
 A1;word;Еда и напитки;hommikusöök;завтрак;breakfast;Hommikusöök on valmis. — Завтрак готов.;Состоит из: hommik (утро) + söök (еда);;
 A1;word;Еда и напитки;lõunasöök;обед;lunch;Lõunasöök on kell kaksteist. — Обед в двенадцать.;Состоит из: lõuna (обед, полдень) + söök (еда);;
 A1;word;Еда и напитки;õhtusöök;ужин;dinner;Mis on õhtusöögiks? — Что на ужин?;Состоит из: õhtu (вечер) + söök (еда);;
-A1;word;Дом;kodu;дом (родной), жильё;home;Minu kodu on Tallinnas. — Мой дом в Таллинне.;;;
 A1;word;Дом;kodus;дома;at home;Ma olen kodus. — Я дома.;Форма от kodu;;a1-here-there
 A1;word;Дом;koju;домой;(to) home;Ma lähen koju. — Я иду домой.;Форма от kodu;;a1-here-there
 A1;word;Дом;maja;дом (здание);house, building;See maja on vana. — Этот дом старый.;;;
@@ -230,12 +281,7 @@ A1;word;Цвета;kollane;жёлтый;yellow;Päike on kollane. — Солнц
 A1;word;Цвета;hall;серый;grey;Täna on hall ilm. — Сегодня серая погода.;;;
 A1;word;Цвета;pruun;коричневый;brown;Tal on pruunid silmad. — У него карие глаза.;;;
 A1;word;Цвета;roosa;розовый;pink;Tüdrukul on roosa kleit. — У девочки розовое платье.;;;
-A1;word;Описание;hea;хороший;good;See on hea raamat. — Это хорошая книга. • Hea küll! — Ладно!;;;
-A1;word;Описание;halb;плохой;bad;Täna on halb ilm. — Сегодня плохая погода.;;;
-A1;word;Описание;hästi;хорошо;well;Sa räägid hästi eesti keelt. — Ты хорошо говоришь по-эстонски.;;;
 A1;word;Описание;halvasti;плохо;badly;Ma magasin halvasti. — Я плохо спал.;;;a2-adverbs
-A1;word;Описание;suur;большой;big;Meil on suur maja. — У нас большой дом.;;;
-A1;word;Описание;väike;маленький;small;Mul on väike koer. — У меня маленькая собака.;;;
 A1;word;Описание;uus;новый;new;Mul on uus telefon. — У меня новый телефон.;;;
 A1;word;Описание;vana;старый;old;See auto on vana. — Эта машина старая.;;;
 A1;word;Описание;noor;молодой;young;Ta on veel noor. — Он ещё молод.;;;
@@ -260,47 +306,18 @@ A1;word;Описание;haige;больной;ill, sick;Ma olen haige. — Я б
 A1;word;Описание;terve;здоровый, целый;healthy, whole;Laps on jälle terve. — Ребёнок снова здоров.;;;
 A1;word;Описание;valmis;готов;ready;Söök on valmis. — Еда готова.;;;
 A1;word;Описание;vaba;свободный;free;Kas see koht on vaba? — Это место свободно?;;;
-A1;word;Действия;olema;быть;to be;Ma olen eestlane. — Я эстонец. • Siin on pood. — Здесь есть магазин.;ma olen, sa oled, ta on. ma olin — я был. ei ole (pole) — нет;;a1-olema
-A1;word;Действия;minema;идти, уходить;to go;Ma lähen tööle. — Я иду на работу. • Kuidas läheb? — Как дела? (букв. как идёт);ma lähen — я иду, ma läksin — я пошёл, mine! — иди!;;a1-infinitives
-A1;word;Действия;tulema;приходить, идти (сюда);to come;Tule siia! — Иди сюда!;ma tulen — я прихожу;;a1-infinitives
-A1;word;Действия;tegema;делать;to do, to make;Mida sa teed? — Что ты делаешь? • Ma teen süüa. — Я готовлю еду.;ma teen — я делаю, ma tegin — я сделал, tee! — делай!;;
-A1;word;Действия;saama;получать, мочь, становиться;to get, can, to become;Kas ma saan aidata? — Могу я помочь? • Ma sain kingituse. — Я получил подарок. • Temast saab arst. — Он станет врачом.;ma saan — я получаю, я могу. saan aru — понимаю. temast saab — он станет;;a1-infinitives
-A1;word;Действия;tahtma;хотеть;to want;Ma tahan süüa. — Я хочу есть. • Ma tahan koju. — Я хочу домой.;ma tahan — я хочу. С формой на -da: tahan süüa;;a1-infinitives
-A1;word;Действия;võima;мочь (иметь право), можно;may, can;Kas ma võin sisse tulla? — Можно мне войти? • Kas ma võin akna avada? — Можно мне открыть окно?;ma võin — я могу, võib — можно. Сравните: oskama — уметь, saama — смочь;;a1-infinitives
-A1;word;Действия;pidama;быть должным;must, to have to;Ma pean minema. — Мне надо идти. • Sa pead puhkama. — Тебе нужно отдохнуть.;ma pean — я должен. С формой на -ma: pean minema;;a1-infinitives
-A1;word;Действия;oskama;уметь;to know how to, can;Kas sa oskad ujuda? — Ты умеешь плавать? • Ma oskan natuke eesti keelt. — Я немного знаю эстонский.;ma oskan — я умею. oskan eesti keelt — знаю эстонский;;a1-infinitives
-A1;word;Действия;teadma;знать;to know;Ma ei tea. — Я не знаю. • Kas sa tead, kus ta elab? — Ты знаешь, где он живёт?;ma tean — я знаю. teadma — знать (факт), tundma — знать (человека);;
 A1;word;Действия;armastama;любить;to love;Ma armastan sind. — Я люблю тебя.;ma armastan — я люблю;;a1-infinitives
-A1;word;Действия;meeldima;нравиться;to like;Mulle meeldib muusika. — Мне нравится музыка. • Kas sulle meeldib siin? — Тебе здесь нравится?;mulle meeldib — мне нравится. Кому — форма на -le;;a1-infinitives
-A1;word;Действия;elama;жить;to live;Ma elan Tallinnas. — Я живу в Таллинне.;ma elan — я живу;;
-A1;word;Действия;töötama;работать;to work;Ta töötab haiglas. — Она работает в больнице.;ma töötan — я работаю;;
-A1;word;Действия;õppima;учиться, изучать;to study, to learn;Ma õpin eesti keelt. — Я учу эстонский язык. • Ma õpin ülikoolis. — Я учусь в университете.;ma õpin — я учусь;;a1-infinitives
 A1;word;Действия;lugema;читать;to read;Ma loen raamatut. — Я читаю книгу.;ma loen — я читаю;;
 A1;word;Действия;kirjutama;писать;to write;Ma kirjutan kirja. — Я пишу письмо.;ma kirjutan — я пишу;;
-A1;word;Действия;rääkima;говорить, разговаривать;to speak, to talk;Kas sa räägid inglise keelt? — Ты говоришь по-английски? • Räägi aeglasemalt, palun. — Говори медленнее, пожалуйста.;ma räägin — я говорю;;
-A1;word;Действия;ütlema;сказать, говорить;to say, to tell;Mida sa ütlesid? — Что ты сказал? • Ütle, palun, kus on jaam. — Скажи, пожалуйста, где вокзал.;ma ütlen — я говорю, скажу;;
-A1;word;Действия;küsima;спрашивать;to ask;Võin ma küsida? — Можно спросить?;ma küsin — я спрашиваю;;
 A1;word;Действия;vastama;отвечать;to answer;Palun vasta küsimusele. — Пожалуйста, ответь на вопрос.;ma vastan — я отвечаю;;
 A1;word;Действия;kuulama;слушать;to listen;Ma kuulan muusikat. — Я слушаю музыку.;ma kuulan — я слушаю;;
-A1;word;Действия;nägema;видеть;to see;Ma näen sind. — Я тебя вижу. • Head nägemist! — До свидания!;ma näen — я вижу;;
 A1;word;Действия;vaatama;смотреть;to look, to watch;Me vaatame filmi. — Мы смотрим фильм.;ma vaatan — я смотрю;;
-A1;word;Действия;sööma;есть, кушать;to eat;Mida sa sööd? — Что ты ешь?;ma söön — я ем;;
-A1;word;Действия;jooma;пить;to drink;Ma joon vett. — Я пью воду.;ma joon — я пью;;
 A1;word;Действия;magama;спать;to sleep;Laps magab. — Ребёнок спит.;ma magan — я сплю;;
 A1;word;Действия;istuma;сидеть;to sit;Istu, palun. — Садись, пожалуйста.;ma istun — я сижу;;
 A1;word;Действия;seisma;стоять;to stand;Ta seisab akna juures. — Он стоит у окна.;ma seisan — я стою;;
-A1;word;Действия;käima;ходить, бывать;to go (regularly), to visit;Ma käin iga päev tööl. — Я каждый день хожу на работу. • Ma käin poes. — Я схожу в магазин.;ma käin — я хожу. käin poes — схожу в магазин (и вернусь);;
 A1;word;Действия;jooksma;бегать, бежать;to run;Ta jookseb pargis. — Он бегает в парке.;ma jooksen — я бегаю;;
-A1;word;Действия;sõitma;ехать, ездить;to drive, to ride;Me sõidame bussiga. — Мы едем на автобусе. • Ma sõidan homme Tartusse. — Завтра я еду в Тарту.;ma sõidan — я еду;;
-A1;word;Действия;ostma;покупать;to buy;Ma ostan leiba. — Я покупаю хлеб.;ma ostan — я покупаю;;
-A1;word;Действия;maksma;платить, стоить;to pay, to cost;Kui palju see maksab? — Сколько это стоит? • Kas ma saan kaardiga maksta? — Можно оплатить картой?;ma maksan — я плачу, see maksab — это стоит;;
-A1;word;Действия;andma;давать;to give;Anna mulle pliiats. — Дай мне карандаш. • Anna andeks! — Прости!;ma annan — я даю, anna! — дай!, anna andeks — прости;;
-A1;word;Действия;võtma;брать;to take;Võta üks komm. — Возьми одну конфету. • Võta aega! — Не торопись!;ma võtan — я беру;;
-A1;word;Действия;panema;класть, ставить;to put;Pane raamat lauale. — Положи книгу на стол. • Pane jope selga. — Надень куртку.;ma panen — я кладу;;
 A1;word;Действия;avama;открывать;to open;Ava uks! — Открой дверь!;ma avan — я открываю;;
 A1;word;Действия;helistama;звонить;to call, to phone;Ma helistan sulle õhtul. — Я позвоню тебе вечером. • Helista mulle! — Позвони мне!;ma helistan — я звоню. Кому — форма на -le: helistan emale;;
-A1;word;Действия;ootama;ждать;to wait;Ma ootan sind. — Я жду тебя. • Oota natuke! — Подожди немного!;ma ootan — я жду;;
-A1;word;Действия;aitama;помогать;to help;Kas sa saad mind aidata? — Ты можешь мне помочь? • Aitäh, et aitasid! — Спасибо, что помог!;ma aitan — я помогаю. Кого — osastav: aita mind (помоги мне);;
 A1;word;Действия;mängima;играть;to play;Lapsed mängivad õues. — Дети играют на улице.;ma mängin — я играю;;
 A1;word;Действия;laulma;петь;to sing;Ta laulab hästi. — Она хорошо поёт.;ma laulan — я пою;;
 A1;word;Действия;ujuma;плавать;to swim;Ma ujun meres. — Я плаваю в море.;ma ujun — я плаваю;;
@@ -366,11 +383,9 @@ A1;word;Животные;jänes;заяц;hare;Jänes jookseb kiiresti. — За�
 A1;word;Животные;lind;птица;bird;Ma näen lindu. — Я вижу птицу.;;;
 A1;word;Животные;hiir;мышь;mouse;Kass püüab hiirt. — Кошка ловит мышь.;;;
 A1;word;Животные;põder;лось;elk, moose;Teel oli põder. — На дороге был лось.;;;
-A1;word;Работа и учёба;töö;работа;work, job;Mul on palju tööd. — У меня много работы.;;;
 A1;word;Работа и учёба;õpetaja;учитель;teacher;Õpetaja on klassis. — Учитель в классе.;;;a2-word-formation
 A1;word;Работа и учёба;õpilane;ученик;pupil, student;Õpilane kirjutab. — Ученик пишет.;;;
 A1;word;Работа и учёба;raamat;книга;book;See raamat on huvitav. — Эта книга интересная.;;;
-A1;word;Работа и учёба;keel;язык;language, tongue;Ma õpin eesti keelt. — Я учу эстонский язык. • Ta näitas mulle keelt. — Он показал мне язык.;Два значения: язык (речь) и язык (во рту). Формы: keele, keelt;;
 A1;word;Работа и учёба;sõna;слово;word;Mida see sõna tähendab? — Что значит это слово?;;;
 A1;word;Работа и учёба;küsimus;вопрос;question;Mul on küsimus. — У меня есть вопрос.;;;
 A1;word;Работа и учёба;vastus;ответ;answer;Vastus on õige. — Ответ правильный.;;;
@@ -379,7 +394,6 @@ A1;word;Работа и учёба;telefon;телефон;phone;Kus on mu telefo
 A1;word;Работа и учёба;kiri;письмо;letter;Ma sain kirja. — Я получил письмо.;;;
 A1;word;Работа и учёба;paber;бумага;paper;Anna mulle paberit. — Дай мне бумагу.;;;
 A1;word;Работа и учёба;pastakas;ручка (шариковая);pen;Kas sul on pastakat? — У тебя есть ручка?;;;
-A1;word;Покупки;raha;деньги;money;Mul pole raha. — У меня нет денег.;;;
 A1;word;Покупки;hind;цена;price;Mis on hind? — Какая цена?;;;
 A1;word;Покупки;euro;евро;euro;See maksab viis eurot. — Это стоит пять евро.;;;
 A1;word;Покупки;kott;сумка, пакет;bag;Mu kott on raske. — Моя сумка тяжёлая.;;;
@@ -713,8 +727,6 @@ A2;word;Слова-связки;üksi;один, в одиночку;alone;Ta ela
 A2;word;Слова-связки;kiiresti;быстро;quickly;Tule kiiresti! — Иди скорее!;;;a2-adverbs
 A2;word;Слова-связки;aeglaselt;медленно;slowly;Räägi aeglaselt, palun. — Говори медленно, пожалуйста.;;;a2-adverbs
 A2;word;Слова-связки;vaikselt;тихо;quietly;Räägi vaikselt, laps magab. — Говори тихо, ребёнок спит.;;;a2-adverbs
-A2;word;Слова-связки;siis;тогда, потом;then;Siis me läksime koju. — Потом мы пошли домой.;;;
-A2;word;Слова-связки;nii;так;so, like this;Ära ole nii kurb. — Не будь таким грустным.;;;
 A2;word;Слова-связки;liiga;слишком;too;See on liiga kallis. — Это слишком дорого.;;;
 A2;word;Слова-связки;rohkem;больше;more;Söö rohkem puuvilju. — Ешь больше фруктов.;;;a2-adverbs
 A2;word;Слова-связки;vähem;меньше;less;Joo vähem kohvi. — Пей меньше кофе.;;;a2-adverbs
@@ -1420,13 +1432,11 @@ A1;word;Местоимения;teda;его, её (кого?);him, her;Kas sa tun
 A1;word;Местоимения;meid;нас (кого?);us;Oota meid! — Подожди нас! • Aita meid, palun. — Помоги нам, пожалуйста.;Форма «кого?» от meie. По-русски «помоги нам», по-эстонски aita meid;;a1-pronouns
 A1;word;Местоимения;teid;вас (кого?);you (plural, polite, object);Tänan teid! — Благодарю вас! • Ma kuulen teid hästi. — Я вас хорошо слышу.;Форма «кого?» от teie;;a1-pronouns
 A1;word;Местоимения;neid;их (кого?);them;Ma näen neid. — Я их вижу. • Ma ootan neid kell viis. — Я жду их в пять.;Форма «кого?» от nemad. Сравните: nende — их (чей?);;a1-pronouns
-A1;word;Местоимения;mulle;мне;to me;Anna mulle vett, palun. — Дай мне воды, пожалуйста. • Mulle meeldib see. — Мне это нравится.;Краткая форма от minule;;a1-pronouns
 A1;word;Местоимения;sulle;тебе;to you;Ma helistan sulle õhtul. — Я позвоню тебе вечером. • Kas sulle meeldib kohv? — Тебе нравится кофе?;Краткая форма от sinule;;a1-pronouns
 A1;word;Местоимения;talle;ему, ей;to him, to her;Ütle talle tere! — Передай ему привет! • Talle meeldib lugeda. — Ей нравится читать.;Краткая форма от temale;;a1-pronouns
 A1;word;Местоимения;meile;нам;to us;Tule meile külla! — Приходи к нам в гости! • Meile meeldib Tallinn. — Нам нравится Таллин.;Форма «кому?» от meie;;a1-pronouns
 A1;word;Местоимения;teile;вам;to you (plural, polite);Kas teile meeldib? — Вам нравится? • Ma saadan teile kirja. — Я отправлю вам письмо.;Форма «кому?» от teie;;a1-pronouns
 A1;word;Местоимения;neile;им;to them;Ma kirjutan neile. — Я им напишу. • Neile meeldib jalgpall. — Им нравится футбол.;Форма «кому?» от nemad;;a1-pronouns
-A1;word;Местоимения;mul;у меня;at me (mul on — I have);Mul on kass. — У меня есть кошка. • Mul ei ole aega. — У меня нет времени.;Краткая форма от minul. Mul on — у меня есть;;a1-pronouns
 A1;word;Местоимения;sul;у тебя;at you (sul on — you have);Kas sul on aega? — У тебя есть время? • Kuidas sul läheb? — Как у тебя дела?;Краткая форма от sinul;;a1-pronouns
 A1;word;Местоимения;tal;у него, у неё;at him, at her (tal on — he/she has);Tal on kaks last. — У неё двое детей. • Tal on täna sünnipäev. — У него сегодня день рождения.;Краткая форма от temal;;a1-pronouns
 A1;word;Местоимения;meil;у нас;at us (meil on — we have);Meil on uus korter. — У нас новая квартира. • Meil on külm. — Нам холодно.;Форма «у кого?» от meie. Также meil — имейл (разг.);meil (у нас);a1-pronouns
@@ -1443,7 +1453,6 @@ A1;word;Местоимения;su;твой (краткая форма);your (sho
 A1;word;Местоимения;seda;это (что?);this, it (object);Ma ei tea seda. — Я этого не знаю. • Kas sa tahad seda? — Ты хочешь это?;Форма «что?» (osastav) от see;;
 A1;word;Местоимения;selle;этого, это (целиком);of this, this (whole);Ma võtan selle. — Я возьму это. • Selle maja aknad on suured. — У этого дома большие окна.;Форма «чей?» от see. Выбирая в магазине: ma võtan selle;;
 A1;word;Местоимения;sellega;с этим;with this;Mida ma sellega teen? — Что мне с этим делать? • Olen sellega nõus. — Я с этим согласен.;Форма «с чем?» от see;;
-A1;word;Вопросительные слова;mida;что? (делаешь, хочешь);what (object);Mida sa teed? — Что ты делаешь? • Mida te soovite? — Что вы желаете?;Форма «что?» (osastav) от mis — после глаголов: mida sa teed, mida sa tahad;;a1-question-words
 A1;word;Вопросительные слова;keda;кого?;whom;Keda sa ootad? — Кого ты ждёшь? • Keda sa armastad? — Кого ты любишь?;Форма «кого?» от kes;;a1-question-words
 A1;word;Вопросительные слова;kelle;чей?;whose;Kelle kott see on? — Чья это сумка? • Kelle juures sa elad? — У кого ты живёшь?;Форма «чей?» от kes;;a1-question-words
 A1;word;Вопросительные слова;kellele;кому?;to whom;Kellele sa helistad? — Кому ты звонишь? • Kellele see kingitus on? — Кому этот подарок?;Форма «кому?» от kes;;a1-question-words
@@ -1465,19 +1474,12 @@ A1;phrase;Вопросы;kui palju kell on;сколько времени;what ti
 A1;phrase;Вопросы;mitu inimest;сколько человек;how many people;Mitu inimest teid on? — Сколько вас человек?;;;a1-question-words
 A1;phrase;Вопросы;kellega koos;с кем вместе;together with whom;Kellega koos sa elad? — С кем ты живёшь?;;;a1-question-words
 A1;phrase;Вопросы;miks mitte;почему бы и нет;why not;Lähme kinno? Miks mitte! — Пойдём в кино? Почему бы и нет!;;;a1-question-words
-A1;word;Местоимения;ma;я (краткая форма);I (short form);Ma olen kodus. — Я дома. • Ma ei tea. — Я не знаю.;Краткая форма от mina;;a1-pronouns
-A1;word;Местоимения;sa;ты (краткая форма);you (short form);Kas sa tuled? — Ты придёшь? • Kus sa elad? — Где ты живёшь?;Краткая форма от sina;;a1-pronouns
-A1;word;Местоимения;ta;он, она (краткая форма);he, she (short form);Ta on minu sõber. — Он мой друг. • Ta ei ole kodus. — Его нет дома.;Краткая форма от tema;;a1-pronouns
-A1;word;Местоимения;me;мы (краткая форма);we (short form);Me elame Tartus. — Мы живём в Тарту. • Me läheme koju. — Мы идём домой.;Краткая форма от meie;;a1-pronouns
-A1;word;Местоимения;te;вы (краткая форма);you (plural, short form);Kas te räägite vene keelt? — Вы говорите по-русски? • Kuhu te lähete? — Куда вы идёте?;Краткая форма от teie;;a1-pronouns
-A1;word;Местоимения;nad;они (краткая форма);they (short form);Nad on kodus. — Они дома. • Nad tulevad homme. — Они придут завтра.;Краткая форма от nemad;;a1-pronouns
 A1;word;Местоимения;oma;свой;own;See on minu oma. — Это моё (собственное). • Võta oma kott! — Возьми свою сумку!;«Свой» для всех лиц: ma armastan oma ema, ta armastab oma ema;;a1-pronouns
 A1;word;Местоимения;sama;тот же, такой же;same;Meil on sama auto. — У нас такая же машина.;;;
 A1;word;Местоимения;selline;такой;such, this kind of;Mulle meeldib selline ilm. — Мне нравится такая погода.;;;
 A1;word;Вопросительные слова;missugune;какой (вопрос);what kind of;Missugune ilm täna on? — Какая сегодня погода? • Missugune ta on? — Какой он (человек)?;Синоним: milline. Состоит из: mis (что) + sugu (род, вид);;a1-question-words
 A1;word;Местоимения;miski;что-то, ничто (с отрицанием);something, nothing (with negation);Miski ei aita. — Ничего не помогает.;;;a2-indefinite
 A1;word;Местоимения;kogu;весь, целый;whole, entire;Ta magas kogu päeva. — Он спал весь день.;;;
-A1;word;Вопросительные слова;kas;ли (вопросительная частица);question particle (whether);Kas sa oled kodus? — Ты дома? • Kas sa räägid eesti keelt? — Ты говоришь по-эстонски?;Ответ повторяет глагол: «jah, räägin» или «ei, ei räägi»;;
 A1;word;Частицы и связки;ju;ведь;after all, you know;See on ju lihtne! — Это ведь просто!;;;
 A1;word;Частицы и связки;ikka;всё-таки, всё ещё;still, of course;Ma armastan sind ikka. — Я всё ещё тебя люблю.;;;
 A1;word;Частицы и связки;just;именно, как раз;just, exactly;Just nii! — Именно так!;;;
@@ -1492,7 +1494,6 @@ A1;word;Частицы и связки;üldse;вообще, совсем;at all,
 A1;word;Частицы и связки;täpselt;точно, ровно;exactly;Kell on täpselt kaks. — Ровно два часа.;;;a2-adverbs
 A1;word;Частицы и связки;lihtsalt;просто;simply, just;Ma lihtsalt puhkan. — Я просто отдыхаю.;;;a2-adverbs
 A1;word;Частицы и связки;kõige;самый (+ прилагательное);most (superlative);See on kõige parem kohvik. — Это самое лучшее кафе.;;;a2-comparison
-A1;word;Частицы и связки;vaja;нужно, надо;necessary, needed;Mul on vaja abi. — Мне нужна помощь. • Mul on vaja minna. — Мне нужно идти.;mul on vaja + osastav (что?) или + форма на -da (что делать?);;
 A1;word;Понятия;osa;часть;part;See on ainult osa tööst. — Это только часть работы.;;;
 A1;word;Понятия;paar;пара, несколько;pair, couple, a few;Ma tulen paari minuti pärast. — Я приду через пару минут.;;;
 A1;word;Понятия;tükk;кусок, штука;piece;Üks tükk kooki, palun. — Один кусок пирога, пожалуйста.;;;
@@ -1639,7 +1640,6 @@ A1;word;Действия;lõppema;заканчиваться;to end;Tund lõpeb 
 A1;word;Действия;toimuma;происходить, проходить;to take place;Kontsert toimub pargis. — Концерт проходит в парке.;see toimub — это происходит;;
 A1;word;Действия;astuma;шагать, ступать / поступать;to step / to enter;Astu sisse! — Входи!;ma astun — я шагаю;;
 A1;word;Действия;asuma;находиться;to be located;Kool asub kesklinnas. — Школа находится в центре.;see asub — это находится;;
-A1;word;Действия;kuulma;слышать;to hear;Ma ei kuule sind. — Я тебя не слышу.;ma kuulen — я слышу;;
 A1;word;Действия;lendama;летать, лететь;to fly;Lind lendab. — Птица летит.;ma lendan — я лечу;;
 A1;word;Действия;liikuma;двигаться;to move;Auto ei liigu. — Машина не двигается.;ma liigun — я двигаюсь;;
 A1;word;Действия;näitama;показывать;to show;Näita mulle pilti. — Покажи мне фото.;ma näitan — я показываю;;
